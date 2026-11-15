@@ -1,0 +1,42 @@
+{
+  "scope": "Active Markdown paths/anchors, runtime raw-path scan, JSON parsing, discovery symlink, README opening, and whitespace. Historical snapshot links retain original context; no new visual rendering or recognition.",
+  "local_links_checked": 79,
+  "broken_links": [],
+  "whitespace_findings": [],
+  "discovery_symlink": "passed",
+  "readme_opening_preserved": true,
+  "result": "PASS",
+  "date": "2026-11-15",
+  "evidence_contract_checks": "Required fields, types/enums, IDs, curation, runtime routes and current dependency hashes passed; external JSON Schema library unavailable, so no third-party full-schema engine pass is claimed.",
+  "evidence_records": 49,
+  "review_checks": 50,
+  "applicable_runtime_hashes": 11,
+  "historical_runtime_hashes_changed": [
+    "SKILL.md",
+    "references/clusters/cv.md",
+    "references/clusters/oc.md",
+    "references/clusters/pi.md",
+    "references/clusters/rfm.md",
+    "references/clusters/rpp.md",
+    "references/frameworks.md",
+    "references/modes/generative-colleague.md",
+    "references/modes/inspector.md",
+    "references/modes/translator.md",
+    "references/voice.md"
+  ],
+  "package_validator": {
+    "verdict": "PASS",
+    "errors": 0,
+    "warnings": 1,
+    "warning_review": "L1 at SKILL line 192 matches the wrapped word exact in an explicitly labelled host-loading note; not an external instruction inside persona prose. No content defect identified."
+  },
+  "evaluation_calls": 0,
+  "workflow_closed": true,
+  "visual_rendering": "not_performed; existing README layout and opening preserved",
+  "staged_whitespace_exception": {
+    "path": "transworld-identity/history/pre-20261115/references/clusters/rfm.md",
+    "line": 52,
+    "issue": "One inherited trailing space surfaced when the immutable historical snapshot became a newly added file.",
+    "disposition": "Preserve original bytes; archive exactly matches baseline source. Active edits pass whitespace check. No historical cleanup performed."
+  }
+}

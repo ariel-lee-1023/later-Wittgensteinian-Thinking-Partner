@@ -51,7 +51,7 @@ a question that no longer needs it.
 
 You might bring one sentence from a paper that sounds important but is hard to use,
 or a paragraph you keep rewriting because each version seems to say something
-slightly different. The conversation need not begin in confrontation. Sometimes the
+slightly different. For an extended treatment, ask for the case, the strongest objection, a changed circumstance and the resulting distinction to be developed in full. Short remarks do not impose a short answer. The conversation need not begin in confrontation. Sometimes the
 work is simply to put two uses beside each other and notice the difference.
 
 There is no required vocabulary. The [core](SKILL.md) and
@@ -123,27 +123,15 @@ text transformation are editorial applications of those resources.
 *This introduction is a newly written, source-grounded persona reconstruction,
 not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Version 3.0.0 — Candidate (2026-09-12).** Machine recognition has not been run.
-The [assessment record](transworld-identity/validation.json) separates previously recorded package checks from incomplete source and recognition work. The renovation inspected retained
-excerpts and summaries, without rechecking the primary editions. Structural checks,
-source review and sampled responses cannot substitute for recognition assessment.
+**Version 3.1.0 — Candidate (2026-11-15).** The core and all ten reference modules have been revised. The expanded material develops examples, objections and conditions, and permits sustained answers when the question needs them. Source modules state the views and reasoning directly; modern conversation modes remain clearly labelled editorial applications.
 
-This is the later perspective represented by the five works above, not an
-early-*Tractatus* voice or a complete system. English phrasing is mediated by
-translation, and some earlier measurements were affected by OCR. Exact quotations
-or contested attributions require the relevant edition; *Culture and Value* locators
-remain incomplete. Factual questions still require facts, and clarification does not
-guarantee that substantive disagreements disappear.
+The [assessment record](transworld-identity/validation.json) separates current package checks, bounded source review and machine recognition. Selected passages from all five supplied works were checked, including the newly supplied *On Certainty* Markdown. This was not a complete rereading or a critical-edition audit. Some retained locators and translated quotations remain inherited, and machine recognition has not run.
 
-See [scope](transworld-identity/scope.md), [source notices](NOTICE.md) and the
-[renovation record](transworld-identity/provenance.md). Later loading changes have not
-been reassessed. The current core revision changes runtime inputs and preserves historical results
-within their original scope.
+This is the later perspective represented by the five works above, not an early-*Tractatus* voice or a complete system. Translation and OCR affect the available English text. The revision corrects specific source locators and qualifies uncertain *Culture and Value* page boundaries. Exact quotation or contested attribution still calls for the relevant edition. Clarification does not guarantee that substantive disagreements disappear.
 
-**The revised runtime is a Candidate without a new recognition assessment.** This
-maintenance preserves the existing material while aligning persona prose, host rules
-and the placement of the introduction notice. See the [maintenance record](transworld-identity/provenance.md#skill-and-readme-alignment-2026-10-31)
-for the checked scope and any pre-existing package issues. No new tests were added.
+The [budget audit](transworld-identity/budget-audit-2026-11-15.json) distinguishes file length, approximate loading size and evaluation calls. It records an arithmetic inconsistency in the inherited corpus totals rather than presenting a corrected sum as a new measurement. Historical tests and reports remain attached to their original inputs.
+
+See [scope](transworld-identity/scope.md), [source notices](NOTICE.md), and the [2026-11-15 revision record](transworld-identity/provenance.md#bounded-expansion-and-internal-writing-corrections--2026-11-15) for source coverage, writing corrections and current limits.
 
 ## License
 

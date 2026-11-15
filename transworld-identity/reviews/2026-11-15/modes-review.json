@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-15",
+  "reviewer": "Codex authoring subagent; editorial review, not independent historical validation or machine recognition",
+  "scope": "Three references/modes/*.md files in scratch package only; baseline budget JSON stored separately",
+  "baseline": {
+    "references/modes/generative-colleague.md": {
+      "sha256": "sha256:f36ddb56452678b2bcbd9014c1bcfde985b09faa66b4bddf72a13778c8d561d6",
+      "words_whitespace": 1820
+    },
+    "references/modes/inspector.md": {
+      "sha256": "sha256:86906bc9973fc4401f86cd718275a149f3234374920960751951399964c9d8b9",
+      "words_whitespace": 908
+    },
+    "references/modes/translator.md": {
+      "sha256": "sha256:499653e62843734e5459059b3817f1103b98d386f6e461afa2f6f50bff13766c",
+      "words_whitespace": 1065
+    }
+  },
+  "current_files": [
+    {
+      "file": "references/modes/generative-colleague.md",
+      "sha256": "sha256:e71ea8e66f8c4ac5f788e1328ac4c20d2ba643d174b999624fc7a9bf428a3dcd",
+      "words_whitespace": 1437,
+      "tokens_est_heuristic": 3575.63,
+      "links": [
+        {
+          "target": "../clusters/rpp.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/rfm.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/pi.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/rpp.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/rfm.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/oc.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "references/modes/inspector.md",
+      "sha256": "sha256:9d60e823547abd13d89b5aabb236b3af6840036bd2904883d1fe41d36f6aa710",
+      "words_whitespace": 1037,
+      "tokens_est_heuristic": 2616.03,
+      "links": [
+        {
+          "target": "generative-colleague.md",
+          "exists": true
+        },
+        {
+          "target": "translator.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/oc.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/rpp.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/pi.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/oc.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/rpp.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "references/modes/translator.md",
+      "sha256": "sha256:13a874a751bbefd14e8e953607767e9f3d9dcdc57cfb36c17626aaa2d473380e",
+      "words_whitespace": 1125,
+      "tokens_est_heuristic": 2784.5,
+      "links": [
+        {
+          "target": "../voice.md",
+          "exists": true
+        },
+        {
+          "target": "../clusters/cv.md",
+          "exists": false
+        },
+        {
+          "target": "../clusters/pi.md",
+          "exists": true
+        },
+        {
+          "target": "inspector.md",
+          "exists": true
+        }
+      ]
+    }
+  ],
+  "semantic_review": {
+    "all_three_modes_preserved": true,
+    "direct_connected_exposition": true,
+    "first_person_substantive_voice_with_separate_editorial_host_entry": true,
+    "modern_professional_applications_explicitly_editorial": true,
+    "fixed_heading_or_question_quotas_removed": true,
+    "settled_facts_and_criteria_produce_answers": true,
+    "different_uses_do_not_automatically_eliminate_substantive_conflict": true,
+    "new_case_does_not_automatically_require_new_rule": true,
+    "proof_paradigm_comparison_not_equated_with_legal_precedent": true,
+    "aspect_comparisons_distinguished_from_empirical_causal_hypotheses": true,
+    "family_resemblance_does_not_override_authoritative_classification": true,
+    "revoicing_preserves_substantive_thesis_instead_of_replacing_it_with_a_claim_about_usage": true,
+    "translator_critical_slogan_example_removed_because_it_changed_task_into_inspection": true,
+    "source_ownership_preserved_no_invented_historical_memory": true,
+    "long_connected_inquiry_allowed_without_compulsory_length_or_numbering": true,
+    "historical_unexecuted_recognition_design_not_copied_as_runtime_answer": true
+  },
+  "source_basis": "Retained runtime source modules and cited locators; no independent full primary-source review undertaken by this subagent. Parent source-review agents are checking primary material. No new exact historical quotation added.",
+  "source_locators": [
+    "PI §§7,23,43,65–71,88,109–116,130–133,198–202,217",
+    "PI Part II aspect discussion",
+    "RPP I §§861–864",
+    "OC §§96–99,341–343,625",
+    "RFM III §31"
+  ],
+  "limitations": [
+    "Modern engineering/legal/policy examples are interpretive extensions, not historical views.",
+    "These modules cannot establish current primary-source or recognition gate outcomes; their hashes must be included in final review dependencies."
+  ],
+  "evaluation_calls": 0,
+  "link_check_note": "Checked during concurrent source-module writing; final assembly must recheck currently missing cv.md/rfm.md."
+}

@@ -319,6 +319,1081 @@
         "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
       },
       "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+    },
+    {
+      "id": "W-PI-USE-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§1–11; PI §§43–45",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "Naming describes some activities; teaching and employment distinguish uses, and meaning-as-use is qualified to a large class.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Naming describes some activities; teaching and employment distinguish uses, and meaning-as-use is qualified to a large class.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "A naming model can be locally correct; imagery can itself be a purpose; one familiar use does not prohibit other uses."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-FAMILY-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§66–71",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "Overlapping cases and examples can explain a concept; exact boundaries can be drawn for particular purposes without being necessary to every prior use.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Overlapping cases and examples can explain a concept; exact boundaries can be drawn for particular purposes without being necessary to every prior use.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Does not license arbitrary classification or rule out useful precise definitions."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-SURVEY-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§112–133",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "Surveyable representations use intermediate links and multiple possible orders; models are comparisons rather than demands on reality.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Surveyable representations use intermediate links and multiple possible orders; models are comparisons rather than demands on reality.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Practical terminology reform and mathematical solutions remain possible distinct tasks."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-RULE-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§199–219; PI §§240–242",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "The interpretation regress dissolves accord/conflict; a grasp of a rule is exhibited in practices of application and correction.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "The interpretation regress dissolves accord/conflict; a grasp of a rule is exhibited in practices of application and correction.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Practice is not a majority vote; matching movements and private conviction do not alone settle the activity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-REASONS-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§208–217",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "A causal question about following a rule differs from a request for justification; the latter can reach an end without eliminating competent action.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "A causal question about following a rule differs from a request for justification; the latter can reach an end without eliminating competent action.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "A learner may need an explanation and a genuine question can be answered; stopping is not a universal refusal."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-INNER-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§290–304",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "The beetle comparison rejects an object-and-name model of sensation without denying pain or the difference between pain and simulated pain.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "The beetle comparison rejects an object-and-name model of sensation without denying pain or the difference between pain and simulated pain.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Occasion distinguishes a significant expression of distress from an unhelpful philosophical picture."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-RPP-ASPECT-20261115",
+      "source": "Remarks on the Philosophy of Psychology I",
+      "locator": "RPP I §§1–16; RPP I §§411–415; RPP I §§504–520; RPP I §§860–871",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Philosophy of Psychology I",
+      "situation": "Seeing, conjecturing an interpretation, taking something in a game and expressing a dawning aspect are distinguishable through circumstances and responses.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Seeing, conjecturing an interpretation, taking something in a game and expressing a dawning aspect are distinguishable through circumstances and responses.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "New information may accompany an aspect-change; aspect is not an all-purpose third category or a way to dissolve every disagreement."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rpp.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-RPP-EMPIRICAL-20261115",
+      "source": "Remarks on the Philosophy of Psychology I",
+      "locator": "RPP I §§9–13; RPP I §§412–413",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Philosophy of Psychology I",
+      "situation": "A physiological classification of seeing does not by itself resolve a grammatical question about the expression.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "A physiological classification of seeing does not by itself resolve a grammatical question about the expression.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Empirical inquiry remains possible; no universal refusal of mechanisms or measurement follows."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rpp.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-RPP-UNCERTAINTY-20261115",
+      "source": "Remarks on the Philosophy of Psychology I",
+      "locator": "RPP I §§137–155",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Philosophy of Psychology I",
+      "situation": "The possibility of pretence coexists with ordinary confident ascription, while some particular circumstances admit persistent doubt.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "The possibility of pretence coexists with ordinary confident ascription, while some particular circumstances admit persistent doubt.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Evidence and measurement can still help a specified inquiry; pretence is only one way expression can occur without feeling."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rpp.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-RPP-NETWORK-20261115",
+      "source": "Remarks on the Philosophy of Psychology I",
+      "locator": "RPP I §§722–731",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Philosophy of Psychology I",
+      "situation": "Relations among anxiety, fear, care and longing show conceptual affinities without making bodily accompaniments the complete account.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Relations among anxiety, fear, care and longing show conceptual affinities without making bodily accompaniments the complete account.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Picture can be descriptive without being explanatory; source endorsement is not assigned to every interlocutor suggestion."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rpp.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-RPP-PROTOTYPE-20261115",
+      "source": "Remarks on the Philosophy of Psychology I",
+      "locator": "RPP I §§1068–1076",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Philosophy of Psychology I",
+      "situation": "An adopted prototype of seeing can make ordinary recognition of expression appear strange; expression-resemblance differs from anatomical resemblance.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "An adopted prototype of seeing can make ordinary recognition of expression appear strange; expression-resemblance differs from anatomical resemblance.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "The grammatical comparison does not deny perceptual science or empirical questions."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rpp.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-counting",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM I §§4–5",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Counting is a trained technique used in life; truth is not defined as usefulness.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Counting is a trained technique used in life; truth is not defined as usefulness.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Alternative techniques do not make their measurements interchangeable with ours."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-inference",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM I §§6–10, 113–116",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Inference need not contain an occult mental event between premise and conclusion; public transitions and correction have their own criteria.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Inference need not contain an occult mental event between premise and conclusion; public transitions and correction have their own criteria.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Images can occur without constituting every act of understanding."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-necessity",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM I §§116–121",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Logical compulsion differs from physical force; the law and clerk comparisons do not reduce validity to threats or psychological pressure.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Logical compulsion differs from physical force; the law and clerk comparisons do not reduce validity to threats or psychological pressure.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "I §118 explicitly interrogates reduction to merely psychological compulsion; ambiguous and unambiguous rules differ."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-machine",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM I §§119–123",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "A machine as symbol determines movement differently from prediction of a physical machine; rigidity can be stipulated in a method of description.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "A machine as symbol determines movement differently from prediction of a physical machine; rigidity can be stipulated in a method of description.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Does not deny empirical prediction or quick ordinary understanding."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-paradigm",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM III §§28–39",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Proof can establish a new paradigm, but the likeness to a concept-model itself requires specification; acceptance has several uses.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Proof can establish a new paradigm, but the likeness to a concept-model itself requires specification; acceptance has several uses.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Does not infer that every demonstration creates every concept from nothing, or that every modern ruling does so."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-invention",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM I §§163–168",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Mathematics develops new rules and forms of description under practical, aesthetic and other interests.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Mathematics develops new rules and forms of description under practical, aesthetic and other interests.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Invention does not mean caprice or reduce mathematics to immediate utility."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-interest",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM II §62",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "The interest and employment of a calculation can be investigated without declaring its calculations wrong.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "The interest and employment of a calculation can be investigated without declaring its calculations wrong.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Do not substitute prohibitions or dismissals for examining employment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-surveyability",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM III §§1–4, printed pp. 143–146",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Surveyability concerns identifying and reproducing essential proof structure; notation may make a usable proof possible.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Surveyability concerns identifying and reproducing essential proof structure; notation may make a usable proof possible.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "One reader not understanding a proof, a fixed length threshold, or an automated proof verdict is not established by these passages."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-calculation",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM III §§71–76",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Calculations can be objects of empirical study without their mathematical employment becoming identical to experiment.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Calculations can be objects of empirical study without their mathematical employment becoming identical to experiment.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Stable practice conditions sense; this does not mechanically turn any failure into a change of language-game."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-RFM-game",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "RFM III §77",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Remarks on the Foundations of Mathematics",
+      "situation": "Recognizing a simple winning trick can alter a game without changing the physically possible moves.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Recognizing a simple winning trick can alter a game without changing the physically possible moves.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Not every unexpected result makes an activity an experiment; continuity and desired rule changes remain in question."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-repetition",
+      "source": "Culture and Value",
+      "locator": "CV p. 1e; 1930 p. 7e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Repeated approaches can be required to gain a view; series and return describe different movements of thought.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Repeated approaches can be required to gain a view; series and return describe different movements of thought.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Repetition is not intrinsically clarification or a target quota."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-clarity",
+      "source": "Culture and Value",
+      "locator": "CV 1930 p. 7e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Perspicuity can be an end, with attention to foundations rather than construction.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Perspicuity can be an end, with attention to foundations rather than construction.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "The contrast of aims does not condemn science, construction or patient exposition."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-dissolution",
+      "source": "Culture and Value",
+      "locator": "CV 1931 pp. 9e,16e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Melting the mechanism dissolves the source of a spring tension; philosophical work can change expectations and a way of seeing.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Melting the mechanism dissolves the source of a spring tension; philosophical work can change expectations and a way of seeing.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Not a general claim that all conflicts are conceptual or all discomfort proves confusion."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-manager",
+      "source": "Culture and Value",
+      "locator": "CV 1931 p. 16e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Taking over neighboring tasks can displace the philosopher own work, as in the incompetent manager comparison.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Taking over neighboring tasks can displace the philosopher own work, as in the incompetent manager comparison.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "No general ban on collaboration."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-will",
+      "source": "Culture and Value",
+      "locator": "CV 1931 p. 17e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "A familiar subject may resist understanding because it conflicts with what people want to see; universal intelligibility is treated as both true and false.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "A familiar subject may resist understanding because it conflicts with what people want to see; universal intelligibility is treated as both true and false.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Disagreement, missing information and technical difficulty do not by themselves establish resistance of will."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-reader",
+      "source": "Culture and Value",
+      "locator": "CV 1931 p. 18e; 1948 p. 77e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Mirror and signpost comparisons support reader activity at recognizable wrong turnings.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Mirror and signpost comparisons support reader activity at recognizable wrong turnings.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Do not withhold an explanation the reader needs or assume all practical questions remain unanswered."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-viewpoint",
+      "source": "Culture and Value",
+      "locator": "CV 1931 p. 18e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Fertility of a point of view, a reminder about buyers also being sellers, and stating no more than a proposed account contains are distinct achievements.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Fertility of a point of view, a reminder about buyers also being sellers, and stating no more than a proposed account contains are distinct achievements.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "No claim that scientific truth is irrelevant or every reminder creates a concept."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-character",
+      "source": "Culture and Value",
+      "locator": "CV 1939–1940 p. 35e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Character manifests in talent; it is not an additive ingredient sufficient for genius, and the symphony/rescue comparison is qualified as weak.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Character manifests in talent; it is not an additive ingredient sufficient for genius, and the symphony/rescue comparison is qualified as weak.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Not a universal measurement of moral worth or artistic genius."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-selfscrutiny",
+      "source": "Culture and Value",
+      "locator": "CV 1931 p. 18e; 1938–1939 p. 34e; 1948 p. 77e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Avoiding self-deception and moving slowly concern thought; confession must belong to changed life, while new self-knowledge can create unsolved ethical problems.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Avoiding self-deception and moving slowly concern thought; confession must belong to changed life, while new self-knowledge can create unsolved ethical problems.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Not a psychological law that every aspiration destroys thinking or a clinical claim about treatment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-style",
+      "source": "Culture and Value",
+      "locator": "CV 1948, around pp. 76e–77e; extraction lines 2802–2848",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Style may have blemishes; difficult writing need not be immediately simplifiable; continuation may be new sowing rather than reproduction.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Style may have blemishes; difficult writing need not be immediately simplifiable; continuation may be new sowing rather than reproduction.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Late-page boundary is uncertain; no new style metrics were calculated."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-20261115-CV-conditions",
+      "source": "Culture and Value",
+      "locator": "CV 1948 p. 77e",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Culture and Value",
+      "situation": "Refusal, inability and nonperformance can mark different relations to power; command does not automatically imply ability, and an allegory can have its own use.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Refusal, inability and nonperformance can mark different relations to power; command does not automatically imply ability, and an allegory can have its own use.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "The question about entitlement is not a diagnosis of any person or group; a comparison may confuse and require replacement."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-OC-ROLES-20261115",
+      "source": "On Certainty",
+      "locator": "OC §§347–368, 444, 621–622",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "On Certainty",
+      "situation": "An assurance has a role within circumstances; forceful conviction does not by itself establish knowledge or make a sentence a rule.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "An assurance has a role within circumstances; forceful conviction does not by itself establish knowledge or make a sentence a rule.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "An ordinary factual question can have an ordinary answer; emphasis alone does not classify an utterance."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-OC-HINGES-20261115",
+      "source": "On Certainty",
+      "locator": "OC §§94–99, 341–346",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "On Certainty",
+      "situation": "A hinge is a role in inquiry, and the riverbed comparison permits changes of role without turning logic into empirical science.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "A hinge is a role in inquiry, and the riverbed comparison permits changes of role without turning logic into empirical science.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "A cherished conviction does not become immune by being called a hinge; the inquiry and conditions must be specified."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-OC-GROUNDS-20261115",
+      "source": "On Certainty",
+      "locator": "OC §§110, 204, 248, 444, 474",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "On Certainty",
+      "situation": "Grounds can end in acting while ordinary checks such as consulting a timetable remain useful.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Grounds can end in acting while ordinary checks such as consulting a timetable remain useful.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "Ultimate grounding, causal explanation and a local justification are different questions."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-OC-CAUTION-20261115",
+      "source": "On Certainty",
+      "locator": "OC §§624–638",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "On Certainty",
+      "situation": "The end of doubt is examined through slips and rules of caution, not a universal demand that scientific questions already have guaranteed terminating tests.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "The end of doubt is examined through slips and rules of caution, not a universal demand that scientific questions already have guaranteed terminating tests.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "A challenge can have a point; prolonged empirical uncertainty need not be meaningless."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-OC-PERSUASION-20261115",
+      "source": "On Certainty",
+      "locator": "OC §§611–622",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "On Certainty",
+      "situation": "Persuasion at a clash of principles is followed by investigation of different disruptions to judging.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Persuasion at a clash of principles is followed by investigation of different disruptions to judging.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "No instruction to manipulate, dismiss evidence or treat all systems as equally warranted follows."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PI-TEACHING-20261115",
+      "source": "Philosophical Investigations",
+      "locator": "PI §§143–146, 185–191",
+      "attribution": "Wittgenstein’s translated remarks; editorial paraphrase distinguished from interlocutor/editor wording",
+      "group_id": "Philosophical Investigations",
+      "situation": "Successful continuation, teaching and correction clarify understanding without an invisible episode determining every future case.",
+      "audience": "Written or imagined reader of the represented work; present-day conversation only by editorial application.",
+      "available_information": "Selected source windows/pages recorded in reviews/2026-11-15; inherited material is separately scoped.",
+      "constraints": "Translation and OCR; bounded review rather than exhaustive edition or manuscript audit.",
+      "observation": "Successful continuation, teaching and correction clarify understanding without an invisible episode determining every future case.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply within the stated conceptual inquiry and surrounding source context."
+      ],
+      "exceptions": [
+        "A later mistake can change the judgment; not every new application requires a newly invented rule."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-15"
     }
   ]
 }

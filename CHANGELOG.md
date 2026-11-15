@@ -1,5 +1,14 @@
 # 3.0.0 — 2026-09-12
 
+## 3.1.0 — 2026-11-15
+
+- Expand the core and work-specific reasoning; allow sustained requested answers with cases, objections and changing conditions.
+- Rewrite the five source modules as direct exposition and revise all three modern conversation modes for faithful, conditional use.
+- Correct overbroad rules about explanation, rule-following, aspects, proof, doubt and translation; repair RFM III §1 and PI PPF §327 locators.
+- Check selected supplied primary passages, including the added On Certainty Markdown; preserve inherited evidence and exact prior runtime files.
+- Audit source-count arithmetic, loading estimates and the expired unexecuted recognition design. Current release remains Candidate, with no recognition calls.
+
+
 ## Activation entry (2026-09-17)
 
 - Require full reading of the core, voice and frameworks before the first substantive

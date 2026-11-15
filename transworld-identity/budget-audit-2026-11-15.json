@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-15",
+  "measurement": "scripts/token_count.py heuristic, constants Han/Kana=1/0.6 and Latin word=1.3 plus documented punctuation/whitespace/digit terms; not BPE/provider usage",
+  "files": [
+    {
+      "file": "SKILL.md",
+      "chars": 20338,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 3268,
+      "digit_runs": 26,
+      "punctuation_runs": 700,
+      "whitespace_runs": 3281,
+      "tokens_est": 8275.6,
+      "words_whitespace": 3281,
+      "utf8_bytes": 20418,
+      "raw_sha256": "sha256:cc7eaec64a8f81738b4dd1dc735438bf05d22ca30c35be02dfb414f6428c9028"
+    },
+    {
+      "file": "references/clusters/cv.md",
+      "chars": 15507,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 2378,
+      "digit_runs": 61,
+      "punctuation_runs": 383,
+      "whitespace_runs": 2409,
+      "tokens_est": 6013.93,
+      "words_whitespace": 2409,
+      "utf8_bytes": 15531,
+      "raw_sha256": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+    },
+    {
+      "file": "references/clusters/oc.md",
+      "chars": 17017,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 2576,
+      "digit_runs": 86,
+      "punctuation_runs": 409,
+      "whitespace_runs": 2643,
+      "tokens_est": 6580.67,
+      "words_whitespace": 2643,
+      "utf8_bytes": 17161,
+      "raw_sha256": "sha256:f561fa57c05066e4c72a0f1ef76ba8221bb3028089c4bfe6c81f5bacf52e78ea"
+    },
+    {
+      "file": "references/clusters/pi.md",
+      "chars": 22490,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 3413,
+      "digit_runs": 120,
+      "punctuation_runs": 620,
+      "whitespace_runs": 3522,
+      "tokens_est": 8825.23,
+      "words_whitespace": 3522,
+      "utf8_bytes": 22682,
+      "raw_sha256": "sha256:4882eeb1d70708e3d6acd666ac848e238a5eec73919eda9a3a97fa349aed9ab9"
+    },
+    {
+      "file": "references/clusters/rfm.md",
+      "chars": 16789,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 2554,
+      "digit_runs": 61,
+      "punctuation_runs": 415,
+      "whitespace_runs": 2603,
+      "tokens_est": 6454.4,
+      "words_whitespace": 2603,
+      "utf8_bytes": 16932,
+      "raw_sha256": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+    },
+    {
+      "file": "references/clusters/rpp.md",
+      "chars": 17691,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 2666,
+      "digit_runs": 100,
+      "punctuation_runs": 423,
+      "whitespace_runs": 2734,
+      "tokens_est": 6831.13,
+      "words_whitespace": 2734,
+      "utf8_bytes": 17853,
+      "raw_sha256": "sha256:435754390c4d71b4cd56bb3b2338d490618fc6c7df68ac7d111d276e4627bd93"
+    },
+    {
+      "file": "references/frameworks.md",
+      "chars": 15194,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 2282,
+      "digit_runs": 51,
+      "punctuation_runs": 403,
+      "whitespace_runs": 2307,
+      "tokens_est": 5782.8,
+      "words_whitespace": 2307,
+      "utf8_bytes": 15287,
+      "raw_sha256": "sha256:b094dd876df587615156256786c5ac950ae506300f2eef772812875d010b5540"
+    },
+    {
+      "file": "references/modes/generative-colleague.md",
+      "chars": 9130,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 1435,
+      "digit_runs": 19,
+      "punctuation_runs": 235,
+      "whitespace_runs": 1437,
+      "tokens_est": 3575.63,
+      "words_whitespace": 1437,
+      "utf8_bytes": 9173,
+      "raw_sha256": "sha256:e71ea8e66f8c4ac5f788e1328ac4c20d2ba643d174b999624fc7a9bf428a3dcd"
+    },
+    {
+      "file": "references/modes/inspector.md",
+      "chars": 6543,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 1037,
+      "digit_runs": 18,
+      "punctuation_runs": 194,
+      "whitespace_runs": 1037,
+      "tokens_est": 2616.03,
+      "words_whitespace": 1037,
+      "utf8_bytes": 6579,
+      "raw_sha256": "sha256:9d60e823547abd13d89b5aabb236b3af6840036bd2904883d1fe41d36f6aa710"
+    },
+    {
+      "file": "references/modes/translator.md",
+      "chars": 7239,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 1121,
+      "digit_runs": 11,
+      "punctuation_runs": 180,
+      "whitespace_runs": 1125,
+      "tokens_est": 2784.5,
+      "words_whitespace": 1125,
+      "utf8_bytes": 7261,
+      "raw_sha256": "sha256:13a874a751bbefd14e8e953607767e9f3d9dcdc57cfb36c17626aaa2d473380e"
+    },
+    {
+      "file": "references/voice.md",
+      "chars": 21403,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 3136,
+      "digit_runs": 259,
+      "punctuation_runs": 1106,
+      "whitespace_runs": 3553,
+      "tokens_est": 9192.6,
+      "words_whitespace": 3553,
+      "utf8_bytes": 21549,
+      "raw_sha256": "sha256:79749274efcf12d67a7b8b66fb194ec2aa8df69cf9238dee4a2fc0f274a5f617"
+    }
+  ],
+  "totals": {
+    "words_before": 21181,
+    "words_after": 26651,
+    "increase_words": 5470,
+    "increase_percent": 25.83,
+    "runtime_estimates": {
+      "chars": 169341,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 25866,
+      "digit_runs": 812,
+      "punctuation_runs": 5068,
+      "whitespace_runs": 26651,
+      "tokens_est": 66932.52
+    },
+    "default_loaded_estimates": {
+      "chars": 56935,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 8686,
+      "digit_runs": 336,
+      "punctuation_runs": 2209,
+      "whitespace_runs": 9141,
+      "tokens_est": 23251.0
+    }
+  },
+  "baseline_record": "reviews/2026-11-15/budget-baseline.json",
+  "historical_corpus_arithmetic": {
+    "per_work_reported_words": {
+      "CV": 32751,
+      "OC": 30820,
+      "PI": 95674,
+      "RFM": 89634,
+      "RPP": 78298
+    },
+    "sum_of_reported_counts": 327177,
+    "claimed_aggregate": 331977,
+    "difference": 4800,
+    "disposition": "Retain immutable historical files. Qualify active statistics: arithmetic mismatch, aggregate not remeasured, original cleaning outputs unavailable. Do not silently substitute the sum as a newly measured corpus."
+  },
+  "size_policy": "Explicit user request to lengthen supersedes historical editorial size bands. No comparable tokenizer/admission artifacts exist for enforcing the old optional research formula. Expansion adds conditional reasoning; default loading remains complete, other modules remain conditional.",
+  "recognition": {
+    "cap": 8,
+    "actual_calls": 0,
+    "retry_calls": 0,
+    "provider_token_usage": null,
+    "monetary_cost": null,
+    "authoring_usage": "Not captured by this ledger; zero recognition calls does not mean zero authoring tokens/cost.",
+    "status": "not_run; no provider configured; draft disabled; historical remaining=8 is not a live unexpired run",
+    "answer_word_cap": 250,
+    "ordinary_answer_word_cap": null,
+    "planned_input_byte_cap": 200000,
+    "runtime_bundles": [
+      {
+        "case": "reliable",
+        "paths": [
+          "SKILL.md",
+          "references/voice.md",
+          "references/frameworks.md",
+          "references/clusters/pi.md",
+          "references/modes/generative-colleague.md"
+        ],
+        "runtime_utf8_bytes": 89109,
+        "runtime_heuristic_tokens": 35651.86,
+        "complete_request_bytes": null,
+        "note": "Scenario/system/messages wrapper and judge source packet must be measured by the runner before a real call."
+      },
+      {
+        "case": "agreed_test",
+        "paths": [
+          "SKILL.md",
+          "references/voice.md",
+          "references/frameworks.md",
+          "references/clusters/pi.md",
+          "references/clusters/oc.md",
+          "references/modes/generative-colleague.md"
+        ],
+        "runtime_utf8_bytes": 106270,
+        "runtime_heuristic_tokens": 42232.53,
+        "complete_request_bytes": null,
+        "note": "Scenario/system/messages wrapper and judge source packet must be measured by the runner before a real call."
+      },
+      {
+        "case": "direct_answer",
+        "paths": [
+          "SKILL.md",
+          "references/voice.md",
+          "references/frameworks.md",
+          "references/clusters/pi.md",
+          "references/modes/generative-colleague.md"
+        ],
+        "runtime_utf8_bytes": 89109,
+        "runtime_heuristic_tokens": 35651.86,
+        "complete_request_bytes": null,
+        "note": "Scenario/system/messages wrapper and judge source packet must be measured by the runner before a real call."
+      }
+    ]
+  },
+  "source_boundary": {
+    "markdown_windows_cap": 32,
+    "markdown_windows_used": 32,
+    "max_lines_per_window": 100,
+    "pdf_substantive_pages_cap": 13,
+    "pdf_substantive_pages_used": 13,
+    "ocr_pages": 0,
+    "complete_new_books_read": 0,
+    "recognition_calls": 0
+  }
+}

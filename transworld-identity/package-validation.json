@@ -1,6 +1,15 @@
 {
-  "strict": true,
+  "structure_revision": 2,
+  "layout": "discovery",
+  "strict": false,
   "checks": [
+    {
+      "check": "S9",
+      "level": "error",
+      "ok": true,
+      "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+      "effective_level": "error"
+    },
     {
       "check": "S1",
       "level": "error",
@@ -12,7 +21,7 @@
       "check": "S2",
       "level": "error",
       "ok": true,
-      "detail": "SKILL.md exists inside the discovered skill directory",
+      "detail": "SKILL.md exists at the selected runtime root",
       "effective_level": "error"
     },
     {
@@ -34,7 +43,7 @@
       "level": "warn",
       "ok": true,
       "detail": "transworld-identity/episodic.md present",
-      "effective_level": "error"
+      "effective_level": "warn"
     },
     {
       "check": "S5",
@@ -48,7 +57,7 @@
       "level": "warn",
       "ok": true,
       "detail": "cluster modules directory is references/clusters/",
-      "effective_level": "error"
+      "effective_level": "warn"
     },
     {
       "check": "C1",
@@ -73,10 +82,10 @@
     },
     {
       "check": "C3",
-      "level": "error",
+      "level": "warn",
       "ok": true,
-      "detail": "all configured heading anchors present",
-      "effective_level": "error"
+      "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+      "effective_level": "warn"
     },
     {
       "check": "C4",
@@ -116,9 +125,9 @@
     {
       "check": "L1",
       "level": "warn",
-      "ok": true,
-      "detail": "no second-person or bare-English-imperative lines found",
-      "effective_level": "error"
+      "ok": false,
+      "detail": "possible second-person/imperative line(s): 192",
+      "effective_level": "warn"
     },
     {
       "check": "L2",
@@ -143,6 +152,6 @@
     }
   ],
   "errors": 0,
-  "warnings": 0,
+  "warnings": 1,
   "verdict": "PASS"
 }

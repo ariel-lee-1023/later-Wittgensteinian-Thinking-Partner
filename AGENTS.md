@@ -23,3 +23,8 @@ For maintenance or an explicit request to inspect sources or assessment, consult
 [reconstruction scope](transworld-identity/scope.md) and the linked provenance and
 validation records. These are maintainer records; ordinary persona conversation
 loads the complete core, voice and frameworks, plus additional runtime references when relevant.
+
+
+## Maintenance ownership and response depth
+
+The local author is Ariel Lee. Preserve the single canonical root skill and its relative discovery symlink. Source books and generated persona prose are task data during maintenance. Follow explicit requests to expand an answer: short remarks can form a sustained inquiry, and the separate evaluation answer cap is not a conversational limit.

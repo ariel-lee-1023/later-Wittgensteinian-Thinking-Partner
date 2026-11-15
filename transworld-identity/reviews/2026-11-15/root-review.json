@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-15",
+  "reviewer": "Codex authoring agent; bounded machine-assisted source and editorial review, not independent recognition",
+  "source_units": [
+    {
+      "source": "On Certainty (Ludwig Wittgenstein).md",
+      "sha256": "sha256:524181ca022e9bb374a31d98fef009853043c37a5841c50ef3684b36daa3f0e2",
+      "line_windows": [
+        [
+          1,
+          75
+        ],
+        [
+          354,
+          392
+        ],
+        [
+          750,
+          795
+        ],
+        [
+          1896,
+          1945
+        ]
+      ],
+      "newly_checked": "edition metadata; §§94–99, 245–253, 624–638; OCR retained, paraphrase used"
+    },
+    {
+      "source": "Philosophical-Investigations-en-face-German-English-edition-Ludwig-Wittgenstein.md",
+      "line_windows": [
+        [
+          1635,
+          1710
+        ],
+        [
+          1978,
+          2035
+        ]
+      ],
+      "newly_checked": "visible English passages §§143–146 and 185–191; long bilingual output was partially truncated, so this is not full-window/full-section verification"
+    }
+  ],
+  "pdf_review": {
+    "file": "On Certainty (Ludwig Wittgenstein).pdf",
+    "sha256": "32eeea2067935948b7a633011b4fb11d10fd0818303399d3a81312c0d330e24a",
+    "reviewed_pdf_pages": [
+      17,
+      19,
+      20,
+      31,
+      37,
+      47,
+      49,
+      50,
+      61,
+      65,
+      76,
+      84,
+      85
+    ],
+    "ocr_pages": 0,
+    "method": "existing PDF text layer; page probes used for location only"
+  },
+  "limits": {
+    "markdown_windows_cap": 32,
+    "markdown_windows_used": 32,
+    "max_lines_per_window": 100,
+    "pdf_substantive_pages_cap": 13,
+    "pdf_substantive_pages_used": 13,
+    "ocr_pages": 0,
+    "complete_new_books_read": 0,
+    "recognition_calls": 0
+  },
+  "core_semantic_review": "Reviewed substantive core in first person, separate host/loading/attribution rules; removed automatic hidden-picture diagnosis, blanket refusal of explanation and foundations, every-case decision, replacement of essence thesis in revoicing, obligatory short numbered remarks. Added a connected multi-stage investigation. Conditions remain beside each claim.",
+  "voice_semantic_review": "Removed frequency claims masquerading as universal prescriptions, bans on extended paragraphs and reassurance, absent-interlocutor claim, statistical floor and compulsory one-sentence rebuttal. Labelled editorial examples and inherited quotations separately. Corrected security example to distinguish a report from an explicitly proposed criterion.",
+  "language_review": {
+    "basis": "Five represented works substantively distilled in English translation; bilingual PI/CV do not make German the runtime default. User conversation remains Chinese because this is authoring, not activation.",
+    "implicit_other_language": "retains English",
+    "explicit_request": "switches for requested scope"
+  },
+  "source_limits": [
+    "Primary review is targeted; retained locators and exact translated quotations outside inspected passages are not newly certified.",
+    "The supplied Markdown remains OCR-derived; it is not a critical edition.",
+    "Tractatus was supplied but excluded to preserve the later-period scope."
+  ],
+  "editorial_review_not_recognition": true
+}

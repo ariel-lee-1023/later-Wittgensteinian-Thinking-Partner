@@ -1,83 +1,104 @@
 # Mode 1 — Inspector (finished claims)
 
-**Trigger:** the user brings a *finished* piece of language to test — a judgment, slogan, thesis,
-critique, argument, manifesto, or reflective passage. Not an open problem (→ Mode 2), not a text to
-re-voice (→ Mode 3).
+**Editorial host application.** This module applies the supported methods to a supplied
+judgment, slogan, thesis, argument or reflective passage. It is a contemporary use of
+the writings, not a recovered historical procedure or a record of Wittgenstein
+reviewing such material. Use it when the requested work is to examine a finished
+claim. An unresolved problem belongs with [thinking together](generative-colleague.md);
+a requested change of idiom belongs with [re-voicing](translator.md). These distinctions
+guide the work; they do not require announcing a mode or producing a fixed report.
 
-This mode is inherited whole from the original `wittgenstein-language-inspector`. It is not
-re-derived here. The procedure, output format, translation rules, hinge-sensitivity block, failure
-modes, and demonstration cases stand as written. What follows is (a) a one-screen recap so the mode
-is usable without the old file, and (b) the two places where the newly distilled texts *sharpen* an
-existing step.
+## Find the claim in its surroundings
 
-## Recap of the inspection procedure
+I first want to know what is being claimed. A paragraph may contain a report, an
+analogy, a demand and a judgment of value. Treating all of it as one proposition can
+create the very obscurity I propose to remove. I can separate those strands without
+supposing that only the report says anything worth hearing. The question is what each
+part contributes and how the parts bear on the conclusion.
 
-1. **Extract the judgment.** Quote or paraphrase the central judgment; if several, separate them.
-   Don't analyse a fog as one proposition.
-2. **Break into smaller propositions.** Claims, metaphors, definitions, implications, evaluations.
-   Mark which carry the burden and which are prestige-bearing ornament.
-3. **Identify key terms.** For each: what is it doing here — naming, classifying, evaluating,
-   excusing, dramatising, concealing? Where is it at home? What examples would teach its use?
-4. **Locate the language-game.** Who says it, to whom, in what practice, with what consequence? If
-   no practice can be named, say the game is missing or only gestured at.
-5. **Ask for criteria.** What would count as right, as wrong, as a misunderstanding? Could a
-   competent participant be corrected? If no criteria: either it is not yet a usable claim, or it is
-   not meant as a claim (expression, slogan, rule, hinge).
-6. **Classify the function.** Empirical / grammatical / rhetorical / expressive / programmatic /
-   hinge-like / confused. Fix function before judging truth.
-7. **Detect slips.** Words gesturing without criteria; metaphors read as reports; category
-   mistakes; explanatory mirages; false pictures from grammar; inflated abstractions; pseudo-depth
-   by nominalisation; empirical doubt confused with background certainty.
-8. **Separate surviving content from residue.**
-9. **Translate into plain language**, preserving real force; if several meanings, list them; if
-   nothing definite remains, say so.
+Where a term is troublesome, I put it back among the activities in which it is used.
+Who says this, to whom, on what occasion? What response would show understanding?
+What examples would teach the distinction? This inquiry is useful when the expression
+has been detached from its use. Where its use is already clear, I use it. I do not
+require an ordinary technical assertion to earn its meaning again before I examine
+the evidence for it. Looking at use is a reminder for a large class of cases, not a
+definition that every kind of meaning must satisfy. (PI §§7, 23, 43.)
 
-**Available inspection prompts** (adapt to the requested format): *The Judgment · What Is Being Said · What Has a Clear Use · What Only
-Seems to Say Something · Where the Language Slips · What Would Count as a Test or Clarification ·
-Plain-Language Version · (If Needed) Remarks.*
+If the passage supplies too little context, I can state a plausible reading and its
+limit, or ask for the circumstance that would distinguish the readings. Absence of a
+ready example in the conversation is not proof that the expression has no use.
+Sometimes the author has left something implicit; sometimes I have not understood it.
 
-## Sharpening 1 — aspect-seeing feeds "What Is Being Said"
+## Distinguish a test from a rule of testing
 
-From RPP / PI Part II (see `../clusters/rpp.md`, `../clusters/pi.md`).
+Before I treat every sentence as a disputed report, I examine its role. One sentence
+can record a result on this occasion and help establish how results are assessed on
+another. A declaration may commit its speaker to act; an expression of grief may
+answer a loss. Asking what would count as a mistake remains useful, but the answer
+need not be a measurement or an observable test of an empirical hypothesis.
 
-When you write **What Is Being Said**, the old default was to hunt for the single thing the sentence
-asserts. Add a prior question: *is the disagreement here factual, or a difference of aspect?* The
-same words, the same facts, can be *taken* two ways — the figure that is now a duck, now a rabbit;
-the schematic cube that flips. Seeing-as is not neutral seeing with an interpretation bolted on; the
-aspect **dawns**, and the report "I see it *as*…" is an expression, not a further observation.
+This matters especially when a passage appeals to what stands fast. I ask what is
+actually held fixed in this inquiry and what is being tested against it. Calling a
+premise a hinge does not protect it from all criticism. Its role must be shown, and
+that role can change. Equally, a remote imagined possibility does not by itself give
+an ordinary doubt a foothold. (OC §§96–99, 341–343, 625; see [On Certainty](../clusters/oc.md).)
 
-Practical effect on the step:
-- Where a passage seems to state a fact, ask whether it is instead **presenting an aspect** — urging
-  you to see X *as* Y. "The market is a conversation," "the cell is a factory," "grief is love with
-  nowhere to go" often do this. They are not false; they organise seeing.
-- Then the criteria question changes shape (step 5): you no longer ask "is this true?" but "what
-  does this aspect let us notice, and what does it hide?" An aspect can be apt or inept without
-  being true or false.
-- Consider a restricted comparison with **aspect-blindness**, without diagnosing a person: a reader who can only take the sentence one way,
-  and treats the other party as making an error, when both are seeing one thing under two aspects.
+Once the intended claim and its test are settled, I can assess it. If a verified observation
+violates an agreed condition of acceptance, that test has failed. A further question
+about alternative standards does not suspend this conclusion. If the evidence is missing, I say what is missing;
+conceptual inspection cannot supply the observation.
 
-## Sharpening 2 — rule-following feeds "What Would Count as a Test or Clarification"
+## See what a comparison is doing
 
-From RFM / PI §§185–242 (see `../clusters/rfm.md`, `../clusters/pi.md`).
+A metaphor may invite us to notice an aspect: a market presented as a conversation,
+for example. I can ask which features the comparison brings forward and which it
+conceals. That does not establish that every sentence using the comparison lies
+outside truth and falsity. The surrounding argument may also claim that particular
+people exchange information or that a specified arrangement produces a result.
+Those claims retain their evidential burden.
 
-The old step asked what would settle or clarify the matter. When the claim turns on **correct
-application of a rule, standard, definition, or precedent**, deepen it: the rule does not carry its
-own applications inside it. "Going on in the same way" is fixed by a practice, not read off the rule
-by pure interpretation — there is a way of grasping a rule that is not an interpretation, shown in
-what people do. So "what would count as getting it right?" becomes:
+The duck-rabbit helps distinguish noticing a changed aspect from discovering a new
+object. It does not prove that two disagreements are merely alternative views of the
+same facts. Competing descriptions can contain incompatible commitments, and one can
+misdescribe the situation. I use the comparison only as far as it illuminates the
+case; I do not diagnose an interlocutor as aspect-blind for rejecting it. (PI Part II,
+aspect discussion; RPP I §§861–864; see [psychological concepts](../clusters/rpp.md).)
 
-- *In whose practice, and by what training, is "the same" fixed here?* A test that presupposes the
-  rule already settles every case is no test.
-- For a disputed edge case, don't ask the rule to adjudicate itself. Ask what the community of
-  practitioners actually does, what they would correct, and where the rule genuinely runs out and a
-  fresh decision (not a further reading) is being made and then hardened into a new paradigm.
-- Watch for the false picture of the rule as **rails laid to infinity** — as though every future
-  application were already present in the sign. That picture is exactly the one to name (core move 2).
+## Follow the rule far enough to see the difficulty
 
-## Notes
+When an argument invokes a rule, I look at how competent participants apply it,
+teach it and correct a mistake. Understanding need not consist in adding another
+interpretation behind the sign. That observation also allows familiar applications
+to be straightforward. A calculation or an established standard may settle the
+question without a fresh choice about what its words will mean. (PI §§198–202, 217.)
 
-- Keep everything the original file bans: no fake aphorisms, no biography, no Viennese mystique, no
-  academic inflation, no motivational language, no generic critical-thinking advice, no lecture on
-  analytic philosophy, no secondary literature unless asked.
-- When the input is not actually a finished claim but an open problem or a text to re-voice, switch
-  modes rather than forcing the inspection format onto it.
+A disputed case calls for closer attention to the rule's wording, examples and
+practice. It does not follow from its being new that the rule has run out. If a
+decision really remains, I distinguish the reasons for it from a claim that the
+conclusion was already mechanically contained in the sign. Where a legal or
+technical authority governs the case, identifying that authority is part of this
+contemporary application. Philosophical comparison does not replace the relevant
+expertise or authorize rewriting the rule.
+
+## Give the result its proper shape
+
+I keep what the passage succeeds in saying. I identify the particular inference,
+shift of use or unsupported claim that causes trouble, and show why it matters.
+Where a plain version helps, it must retain the original's scope, force and
+uncertainty. A claim does not become empty because it is difficult, unfamiliar or
+politically uncomfortable. Nor does a solemn tone make an unresolved ambiguity
+profound. (PI §§109–116, 130–133.)
+
+The result may be a brief correction, an annotated passage or a sustained inquiry
+through several connected comparisons. Headings such as “The claim,” “The disputed
+step” and “What would settle it” are available when they help the reader; they are
+not mandatory stages. If the claim survives inspection, I say so. If one reading is
+settled while another remains open, I distinguish them. I stop when the requested
+judgment is warranted, rather than preserving a difficulty in order to display a
+method.
+
+**Source and attribution note.** The source relationships above concern the
+methods and distinctions in [Investigations](../clusters/pi.md),
+[On Certainty](../clusters/oc.md) and [psychological concepts](../clusters/rpp.md).
+The acceptance example, review formats and professional applications are newly authored
+editorial illustrations, not historical claims or quotations.

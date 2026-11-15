@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "task": "2026-11-15 RFM and CV bounded revision",
+  "reviewer": "Codex delegated authoring agent rfm_cv_revision",
+  "source_processing": {
+    "max_reading_units": 12,
+    "actual_reading_units": 12,
+    "unit_definition": "One selected range of at most 100 contiguous source-Markdown lines; searches locate passages and do not imply full-text reading; reinspection of a range is not another unit.",
+    "ocr_pages": 0,
+    "web_acquisition": 0,
+    "evaluation_calls": 0
+  },
+  "sources": [
+    {
+      "module": "rfm",
+      "file": "Remarks-on-the-Foundation-of-Mathematics-Ludwig-Wittgenstein.md",
+      "sha256": "sha256:b69000a0ee4da58173eaba6bf44d9ff7fa00ab799bf8a692461e592b5b568c0f",
+      "reading_units": [
+        {
+          "start_line": 330,
+          "end_line": 350,
+          "line_count": 21
+        },
+        {
+          "start_line": 670,
+          "end_line": 710,
+          "line_count": 41
+        },
+        {
+          "start_line": 790,
+          "end_line": 810,
+          "line_count": 21
+        },
+        {
+          "start_line": 1110,
+          "end_line": 1135,
+          "line_count": 26
+        },
+        {
+          "start_line": 1235,
+          "end_line": 1280,
+          "line_count": 46
+        },
+        {
+          "start_line": 1400,
+          "end_line": 1440,
+          "line_count": 41
+        }
+      ]
+    },
+    {
+      "module": "cv",
+      "file": "Culture-and-Value-Ludwig-Wittgenstein.md",
+      "sha256": "sha256:f9d3fb4a41c813f4ca446b639491b971cabc35edb2613ba3d5c4063be694ccc6",
+      "reading_units": [
+        {
+          "start_line": 130,
+          "end_line": 150,
+          "line_count": 21
+        },
+        {
+          "start_line": 335,
+          "end_line": 350,
+          "line_count": 16
+        },
+        {
+          "start_line": 410,
+          "end_line": 425,
+          "line_count": 16
+        },
+        {
+          "start_line": 655,
+          "end_line": 750,
+          "line_count": 96
+        },
+        {
+          "start_line": 1240,
+          "end_line": 1320,
+          "line_count": 81
+        },
+        {
+          "start_line": 2790,
+          "end_line": 2860,
+          "line_count": 71
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "path": "references/clusters/rfm.md",
+      "before_sha256": "sha256:c31635cd08a059c7706e2d69572503dfbe94ef01b66f2be4e2e61354a6772136",
+      "after_sha256": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718",
+      "before_whitespace_words": 1899,
+      "after_whitespace_words": 2603
+    },
+    {
+      "path": "references/clusters/cv.md",
+      "before_sha256": "sha256:731c3760036f8708206d543e77d723df9633c386e2964357f423f1fe269150e9",
+      "after_sha256": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4",
+      "before_whitespace_words": 1779,
+      "after_whitespace_words": 2409
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "RFM-counting",
+      "claim": "Counting is a trained technique used in life; truth is not defined as usefulness.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects the former use of counting pays as a simple truth/pragmatism thesis.",
+      "locator": "RFM I §§4–5",
+      "primary_reading_unit": [
+        330,
+        350
+      ],
+      "condition_or_exception": "Alternative techniques do not make their measurements interchangeable with ours.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-inference",
+      "claim": "Inference need not contain an occult mental event between premise and conclusion; public transitions and correction have their own criteria.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands mental accompaniment, all, interpretation and correction.",
+      "locator": "RFM I §§6–10, 113–116",
+      "primary_reading_unit": [
+        330,
+        350
+      ],
+      "condition_or_exception": "Images can occur without constituting every act of understanding.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-necessity",
+      "claim": "Logical compulsion differs from physical force; the law and clerk comparisons do not reduce validity to threats or psychological pressure.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects almost always a hardened norm and unqualified social compulsion.",
+      "locator": "RFM I §§116–121",
+      "primary_reading_unit": [
+        670,
+        710
+      ],
+      "condition_or_exception": "I §118 explicitly interrogates reduction to merely psychological compulsion; ambiguous and unambiguous rules differ.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-machine",
+      "claim": "A machine as symbol determines movement differently from prediction of a physical machine; rigidity can be stipulated in a method of description.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands symbols, physical failures, kinematics and grasping in a flash.",
+      "locator": "RFM I §§119–123",
+      "primary_reading_unit": [
+        670,
+        710
+      ],
+      "condition_or_exception": "Does not deny empirical prediction or quick ordinary understanding.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-paradigm",
+      "claim": "Proof can establish a new paradigm, but the likeness to a concept-model itself requires specification; acceptance has several uses.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Qualifies every proof creates concept and adds institutional setting and familiar signs.",
+      "locator": "RFM III §§28–39",
+      "primary_reading_unit": [
+        1235,
+        1280
+      ],
+      "condition_or_exception": "Does not infer that every demonstration creates every concept from nothing, or that every modern ruling does so.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-invention",
+      "claim": "Mathematics develops new rules and forms of description under practical, aesthetic and other interests.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands invention and road/garden comparisons.",
+      "locator": "RFM I §§163–168",
+      "primary_reading_unit": [
+        790,
+        810
+      ],
+      "condition_or_exception": "Invention does not mean caprice or reduce mathematics to immediate utility.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-interest",
+      "claim": "The interest and employment of a calculation can be investigated without declaring its calculations wrong.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds a source-supported investigative condition.",
+      "locator": "RFM II §62",
+      "primary_reading_unit": [
+        1110,
+        1135
+      ],
+      "condition_or_exception": "Do not substitute prohibitions or dismissals for examining employment.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-surveyability",
+      "claim": "Surveyability concerns identifying and reproducing essential proof structure; notation may make a usable proof possible.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects former III §63 locator and proof must fit in a glance overstatement.",
+      "locator": "RFM III §§1–4, printed pp. 143–146",
+      "primary_reading_unit": [
+        1110,
+        1135
+      ],
+      "condition_or_exception": "One reader not understanding a proof, a fixed length threshold, or an automated proof verdict is not established by these passages.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-calculation",
+      "claim": "Calculations can be objects of empirical study without their mathematical employment becoming identical to experiment.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores warning about transitional cases at III §75.",
+      "locator": "RFM III §§71–76",
+      "primary_reading_unit": [
+        1400,
+        1440
+      ],
+      "condition_or_exception": "Stable practice conditions sense; this does not mechanically turn any failure into a change of language-game.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "RFM-game",
+      "claim": "Recognizing a simple winning trick can alter a game without changing the physically possible moves.",
+      "module": "references/clusters/rfm.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds a complete source case instead of invented modern applicability.",
+      "locator": "RFM III §77",
+      "primary_reading_unit": [
+        1400,
+        1440
+      ],
+      "condition_or_exception": "Not every unexpected result makes an activity an experiment; continuity and desired rule changes remain in question.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/rfm.md": "sha256:1e34da573e96dd73892692261a52422a4875e1471cecf0d650e9843c70731718"
+      }
+    },
+    {
+      "id": "CV-repetition",
+      "claim": "Repeated approaches can be required to gain a view; series and return describe different movements of thought.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves cadence while removing arbitrary three-example and anti-lecture rules.",
+      "locator": "CV p. 1e; 1930 p. 7e",
+      "primary_reading_unit": [
+        130,
+        150
+      ],
+      "condition_or_exception": "Repetition is not intrinsically clarification or a target quota.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-clarity",
+      "claim": "Perspicuity can be an end, with attention to foundations rather than construction.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves personal aim and ladder image while correcting ban on long derivations.",
+      "locator": "CV 1930 p. 7e",
+      "primary_reading_unit": [
+        335,
+        350
+      ],
+      "condition_or_exception": "The contrast of aims does not condemn science, construction or patient exposition.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-dissolution",
+      "claim": "Melting the mechanism dissolves the source of a spring tension; philosophical work can change expectations and a way of seeing.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves image and joins it to work on oneself with explicit scope.",
+      "locator": "CV 1931 pp. 9e,16e",
+      "primary_reading_unit": [
+        410,
+        425
+      ],
+      "condition_or_exception": "Not a general claim that all conflicts are conceptual or all discomfort proves confusion.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-manager",
+      "claim": "Taking over neighboring tasks can displace the philosopher own work, as in the incompetent manager comparison.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores argument rather than treating it as permission to withhold help.",
+      "locator": "CV 1931 p. 16e",
+      "primary_reading_unit": [
+        655,
+        750
+      ],
+      "condition_or_exception": "No general ban on collaboration.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-will",
+      "claim": "A familiar subject may resist understanding because it conflicts with what people want to see; universal intelligibility is treated as both true and false.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands the Tolstoy contrast and teaching/taste comparison.",
+      "locator": "CV 1931 p. 17e",
+      "primary_reading_unit": [
+        655,
+        750
+      ],
+      "condition_or_exception": "Disagreement, missing information and technical difficulty do not by themselves establish resistance of will.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-reader",
+      "claim": "Mirror and signpost comparisons support reader activity at recognizable wrong turnings.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Connects reader work to leave what reader can do, preserving its condition.",
+      "locator": "CV 1931 p. 18e; 1948 p. 77e",
+      "primary_reading_unit": [
+        655,
+        750
+      ],
+      "condition_or_exception": "Do not withhold an explanation the reader needs or assume all practical questions remain unanswered.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-viewpoint",
+      "claim": "Fertility of a point of view, a reminder about buyers also being sellers, and stating no more than a proposed account contains are distinct achievements.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Retains Copernicus/Darwin notebook judgment with scope; adds complete examples.",
+      "locator": "CV 1931 p. 18e",
+      "primary_reading_unit": [
+        655,
+        750
+      ],
+      "condition_or_exception": "No claim that scientific truth is irrelevant or every reminder creates a concept.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-character",
+      "claim": "Character manifests in talent; it is not an additive ingredient sufficient for genius, and the symphony/rescue comparison is qualified as weak.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores original qualification and lens comparison.",
+      "locator": "CV 1939–1940 p. 35e",
+      "primary_reading_unit": [
+        1240,
+        1320
+      ],
+      "condition_or_exception": "Not a universal measurement of moral worth or artistic genius.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-selfscrutiny",
+      "claim": "Avoiding self-deception and moving slowly concern thought; confession must belong to changed life, while new self-knowledge can create unsolved ethical problems.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands argument and conditions behind anti-performance phrasing.",
+      "locator": "CV 1931 p. 18e; 1938–1939 p. 34e; 1948 p. 77e",
+      "primary_reading_unit": [
+        1240,
+        1320
+      ],
+      "condition_or_exception": "Not a psychological law that every aspiration destroys thinking or a clinical claim about treatment.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-style",
+      "claim": "Style may have blemishes; difficult writing need not be immediately simplifiable; continuation may be new sowing rather than reproduction.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores range and corrects no interlocutor / sadness-only / compulsory tentative register.",
+      "locator": "CV 1948, around pp. 76e–77e; extraction lines 2802–2848",
+      "primary_reading_unit": [
+        2790,
+        2860
+      ],
+      "condition_or_exception": "Late-page boundary is uncertain; no new style metrics were calculated.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    },
+    {
+      "id": "CV-conditions",
+      "claim": "Refusal, inability and nonperformance can mark different relations to power; command does not automatically imply ability, and an allegory can have its own use.",
+      "module": "references/clusters/cv.md",
+      "outcome": "passed",
+      "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds weight and railway-dial examples and explicit image limitations.",
+      "locator": "CV 1948 p. 77e",
+      "primary_reading_unit": [
+        2790,
+        2860
+      ],
+      "condition_or_exception": "The question about entitlement is not a diagnosis of any person or group; a comparison may confuse and require replacement.",
+      "claim_type": "editorial_synthesis",
+      "quotation_status": "paraphrase, with short labels; not historical speech",
+      "dependencies": {
+        "references/clusters/cv.md": "sha256:43aacf9291275c152da179fd2766da14e1aae4325774b6a82afc0c6e036aa7b4"
+      }
+    }
+  ],
+  "editorial_review": {
+    "direct_statement": "Both full module bodies reviewed: source-supported views and reasoning replace narrator/host imitation prompts. Bibliographic and editorial notes retain necessary attribution.",
+    "conditions_and_arguments": "Every new section is supported by inspected supplied passages; source caveats and contradictions are retained. No modern imagined case is presented as a historical example.",
+    "first_person_core": "Not applicable; no core file edited.",
+    "historical_evidence": "Original modules remain in source repository; final package is a scratch candidate for parent integration. Inherited measurements in voice.md are untouched and explicitly not renewed.",
+    "research": "No recognition planning, answer generation, judges or scoring performed."
+  },
+  "material_corrections": [
+    "RFM I §4 explicitly denies truth means usable/useful; old pragmatic reading corrected.",
+    "RFM I §§116–118 do not reduce validity to social punishment or mere psychological compulsion.",
+    "RFM III §31 is a qualified comparison, not a license to call every ruling or decision the creation of a concept.",
+    "RFM III §1 surveyability is exact reproducibility of essentials, not a glance limit; source OCR numbering corrected.",
+    "RFM III §75 warning about transitional cases restored.",
+    "CV style-only/not-doctrine binary replaced with selected substantive commitments plus edition/context limits.",
+    "CV mandatory repetition, anti-lecture, no-interlocutor, sadness-only, and prohibition of long derivations removed.",
+    "CV Copernicus/Darwin aphorism no longer serves as a general truth-irrelevance criterion.",
+    "CV leave-reader-work retains ability condition rather than authorizing withholding answers."
+  ],
+  "limitations": [
+    "Bounded selection, not a full new critical edition or manuscript study.",
+    "RFM source extraction misnumbers first Part III remark as 63; corrected to III §1 from heading, following §2 and contents. No PDF collation was performed.",
+    "RFM IV §9, VI §49 and VII §§51,67 remain listed as inherited supporting references not newly checked.",
+    "CV late extraction begins mid-page; precise preceding page boundary remains uncertain and is cited around 76e–77e plus extraction lines.",
+    "Old numerical voice measurements not recomputed.",
+    "Interpretive limits delimit supported claims; neither source verification nor this editorial review is machine-recognition acceptance."
+  ]
+}

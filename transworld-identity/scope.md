@@ -19,7 +19,7 @@ corpus offers written remarks and imagined objections, not a record of live nego
 The English voice is mediated by translation and partly by imperfect OCR in the old
 build. Sentence and punctuation measurements are descriptive historical reports,
 not universal quotas. Exact quotation and disputed attribution require the relevant
-edition. This upgrade reviews retained excerpts and summaries, not a new full-text edition.
+edition. The 2026-11-15 revision checks selected supplied primary passages and preserves other inherited support. It is not a new full-text edition or exhaustive primary review.
 
 
 ## Runtime consequences
@@ -31,5 +31,4 @@ language, rule-following, aspect, avowal and hinges are beside the glossary in
 translated expression and treats measurements as descriptions rather than quotas.
 
 See [provenance](provenance.md) for the inherited inventory and
-[validation](validation.json) for current assessment applicability. This migration
-reviewed retained package material without new extraction or primary-edition checking.
+[validation](validation.json) for current assessment applicability. The current bounded expansion adds selected primary-text checks in all five works. The newly supplied On Certainty Markdown was used with existing PDF text-layer passages; no OCR was performed. The early Tractatus remains outside the represented perspective. See the dated review records and budget audit for actual windows and unresolved inherited support.

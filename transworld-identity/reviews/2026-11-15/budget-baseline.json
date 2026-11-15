@@ -1,0 +1,311 @@
+{
+  "review_date": "2026-11-15",
+  "reviewer": "Codex budget audit subagent; deterministic read-only inspection, no recognition calls",
+  "baseline_commit": "3c4383385043bd257a359781cc34ae89744d6376",
+  "working_tree_at_review": "clean",
+  "measurement": {
+    "method": "scripts/token_count.py heuristic; not provider/BPE token use",
+    "constants": {
+      "tokens_per_han_char": 1.6666666666666667,
+      "tokens_per_latin_word": 1.3
+    },
+    "files": [
+      {
+        "file": "SKILL.md",
+        "chars": 15689,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 2554,
+        "digit_runs": 17,
+        "punctuation_runs": 652,
+        "whitespace_runs": 2579,
+        "tokens_est": 6577.6,
+        "words_whitespace": 2579,
+        "utf8_bytes": 15757,
+        "sha256": "sha256:be20105025c8b68b52dc60ea0e8ce9918c659c4d9ff004085856a555d2b530e2"
+      },
+      {
+        "file": "references/clusters/cv.md",
+        "chars": 10462,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1697,
+        "digit_runs": 35,
+        "punctuation_runs": 457,
+        "whitespace_runs": 1779,
+        "tokens_est": 4501.77,
+        "words_whitespace": 1779,
+        "utf8_bytes": 10526,
+        "sha256": "sha256:731c3760036f8708206d543e77d723df9633c386e2964357f423f1fe269150e9"
+      },
+      {
+        "file": "references/clusters/oc.md",
+        "chars": 12884,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 2066,
+        "digit_runs": 79,
+        "punctuation_runs": 649,
+        "whitespace_runs": 2215,
+        "tokens_est": 5699.93,
+        "words_whitespace": 2215,
+        "utf8_bytes": 13003,
+        "sha256": "sha256:b29bc4dc7cde89eb048a5b11c1946671365d4a7579aa5188ed11844add1f5d0c"
+      },
+      {
+        "file": "references/clusters/pi.md",
+        "chars": 15945,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 2483,
+        "digit_runs": 117,
+        "punctuation_runs": 988,
+        "whitespace_runs": 2708,
+        "tokens_est": 7144.3,
+        "words_whitespace": 2708,
+        "utf8_bytes": 16132,
+        "sha256": "sha256:4801e512a3a6448113685fce01479f602182ebbd0adf00e8aed6162f52741ead"
+      },
+      {
+        "file": "references/clusters/rfm.md",
+        "chars": 11106,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1770,
+        "digit_runs": 71,
+        "punctuation_runs": 589,
+        "whitespace_runs": 1899,
+        "tokens_est": 4916.87,
+        "words_whitespace": 1899,
+        "utf8_bytes": 11202,
+        "sha256": "sha256:c31635cd08a059c7706e2d69572503dfbe94ef01b66f2be4e2e61354a6772136"
+      },
+      {
+        "file": "references/clusters/rpp.md",
+        "chars": 12026,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1870,
+        "digit_runs": 88,
+        "punctuation_runs": 650,
+        "whitespace_runs": 2018,
+        "tokens_est": 5268.27,
+        "words_whitespace": 2018,
+        "utf8_bytes": 12167,
+        "sha256": "sha256:5f5f0964d65a67a4050e448357da4a0c9aff14c75467e199e46abcfb41560aa2"
+      },
+      {
+        "file": "references/frameworks.md",
+        "chars": 7268,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1039,
+        "digit_runs": 78,
+        "punctuation_runs": 548,
+        "whitespace_runs": 1236,
+        "tokens_est": 3275.97,
+        "words_whitespace": 1236,
+        "utf8_bytes": 7367,
+        "sha256": "sha256:ab8da4ab44f60925144738869f76fb0d73cc7a655bbf939928772fa349eb3c2d"
+      },
+      {
+        "file": "references/modes/generative-colleague.md",
+        "chars": 10896,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1750,
+        "digit_runs": 15,
+        "punctuation_runs": 472,
+        "whitespace_runs": 1820,
+        "tokens_est": 4592.33,
+        "words_whitespace": 1820,
+        "utf8_bytes": 10958,
+        "sha256": "sha256:f36ddb56452678b2bcbd9014c1bcfde985b09faa66b4bddf72a13778c8d561d6"
+      },
+      {
+        "file": "references/modes/inspector.md",
+        "chars": 5592,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 860,
+        "digit_runs": 18,
+        "punctuation_runs": 298,
+        "whitespace_runs": 908,
+        "tokens_est": 2352.93,
+        "words_whitespace": 908,
+        "utf8_bytes": 5627,
+        "sha256": "sha256:86906bc9973fc4401f86cd718275a149f3234374920960751951399964c9d8b9"
+      },
+      {
+        "file": "references/modes/translator.md",
+        "chars": 6543,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 1012,
+        "digit_runs": 19,
+        "punctuation_runs": 329,
+        "whitespace_runs": 1065,
+        "tokens_est": 2738.73,
+        "words_whitespace": 1065,
+        "utf8_bytes": 6601,
+        "sha256": "sha256:499653e62843734e5459059b3817f1103b98d386f6e461afa2f6f50bff13766c"
+      },
+      {
+        "file": "references/voice.md",
+        "chars": 17206,
+        "chars_han": 0,
+        "chars_kana": 0,
+        "words_latin": 2497,
+        "digit_runs": 286,
+        "punctuation_runs": 1191,
+        "whitespace_runs": 2954,
+        "tokens_est": 7894.3,
+        "words_whitespace": 2954,
+        "utf8_bytes": 17336,
+        "sha256": "sha256:6b2da15b975c99a3a08e5fbdcf5db49adbdda4d6a54438f217572f0e87685a8e"
+      }
+    ],
+    "runtime_total": {
+      "chars": 125617,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 19598,
+      "digit_runs": 823,
+      "punctuation_runs": 6823,
+      "whitespace_runs": 21181,
+      "tokens_est": 54963.0
+    },
+    "default_runtime_total": {
+      "chars": 40163,
+      "chars_han": 0,
+      "chars_kana": 0,
+      "words_latin": 6090,
+      "digit_runs": 381,
+      "punctuation_runs": 2391,
+      "whitespace_runs": 6769,
+      "tokens_est": 17747.87
+    }
+  },
+  "current_validation": {
+    "record_status": "candidate",
+    "record_gates": {
+      "package": "passed",
+      "source": "inconclusive",
+      "machine_recognition": "not_run"
+    },
+    "mismatched_module_hashes": [
+      "SKILL.md",
+      "references/clusters/cv.md",
+      "references/clusters/oc.md",
+      "references/clusters/pi.md",
+      "references/clusters/rfm.md",
+      "references/clusters/rpp.md",
+      "references/frameworks.md",
+      "references/modes/generative-colleague.md",
+      "references/modes/inspector.md",
+      "references/modes/translator.md",
+      "references/voice.md"
+    ],
+    "actual_package_check": {
+      "command": "python3 scripts/validate_package.py PERSONA",
+      "outcome": "PASS",
+      "errors": 0,
+      "warnings": 1,
+      "warning": "L1 possible second-person/imperative line 192 in explicitly labelled host loading note; editorial review required"
+    }
+  },
+  "historical_corpus_arithmetic": {
+    "per_work_reported_words": {
+      "CV": 32751,
+      "OC": 30820,
+      "PI": 95674,
+      "RFM": 89634,
+      "RPP": 78298
+    },
+    "sum_of_reported_counts": 327177,
+    "claimed_aggregate": 331977,
+    "difference": 4800,
+    "disposition": "Retain immutable historical files. Qualify active statistics: arithmetic mismatch, aggregate not remeasured, original cleaning outputs unavailable. Do not silently substitute the sum as a newly measured corpus."
+  },
+  "length_budget": {
+    "legacy_module_band_tokens": [
+      1500,
+      4000
+    ],
+    "legacy_claimed_realized_tokens": [
+      2500,
+      3850
+    ],
+    "legacy_tokenizer": "not recorded/reproducible in available original report",
+    "current_optional_research_formula": "scripts/cluster_budget.py and references/scoring.md; not ordinary standard acceptance prerequisite",
+    "missing_required_formula_artifacts": [
+      "scores.json",
+      "coverage_map.json",
+      "clusters/manifest.json"
+    ],
+    "ceiling_if_legacy_five_cluster_structure_is_used": 6000,
+    "core_estimate_relative_to_ceiling": 1.0962666666666667,
+    "claim_limit": "Do not retroactively call historical sizes wrong using a different estimator, or invent diagnostic counts to compute a supposedly exact budget. Explicit user request to lengthen permits documented editorial expansion supported by sources."
+  },
+  "recognition_budget": {
+    "historical_cap": 8,
+    "historical_consumed": 0,
+    "historical_remaining_numeric": 8,
+    "historical_deadline_utc": "2026-09-12T15:36:01.140972+00:00",
+    "current_reusability": "expired historical contract, not a live authorization/deadline",
+    "prepared_design_only": true,
+    "configuration": {
+      "endpoint": null,
+      "generator_model": null,
+      "judge_models": null,
+      "dispatch_enabled": false
+    },
+    "limits": {
+      "total_calls": 8,
+      "answer_generations": 6,
+      "judge_calls": 2,
+      "max_words": 250,
+      "answer_max_tokens": 900,
+      "judge_max_tokens": 12000,
+      "input_token_limit": 80000,
+      "timeout_seconds": 120
+    },
+    "runtime_bundles": [
+      {
+        "case": "reliable",
+        "original_runtime_bytes": 60183,
+        "activation_complete_runtime_bytes": 67550,
+        "missing_required_modules": [
+          "references/frameworks.md"
+        ]
+      },
+      {
+        "case": "agreed_test",
+        "original_runtime_bytes": 73186,
+        "activation_complete_runtime_bytes": 80553,
+        "missing_required_modules": [
+          "references/frameworks.md"
+        ]
+      },
+      {
+        "case": "direct_answer",
+        "original_runtime_bytes": 60183,
+        "activation_complete_runtime_bytes": 67550,
+        "missing_required_modules": [
+          "references/frameworks.md"
+        ]
+      }
+    ],
+    "input_allowance_issue": "agreed_test with required frameworks is 80553 runtime bytes before message JSON and scenario; exceeds old 80000 conservative UTF-8 byte allowance. Expansion requires a correctly frozen input cap or justified explicit routing adjustment.",
+    "evaluation_vs_runtime_length": "max_words 250 applies to paired recognition answers only, not ordinary persona answers or skill file length.",
+    "new_recognition_calls": 0,
+    "token_cost": "No provider usage/model/pricing known; no monetary figure inferred."
+  },
+  "recommendations": [
+    "Expand source-supported distinctions and longer connected inquiry, including conditional exceptions; do not add filler to satisfy legacy bands.",
+    "Separate approximate package/default-loaded token estimates from actual model use and eight-call evaluation ceiling.",
+    "Update active validation hashes and preserve old byte-for-byte historical records.",
+    "Preserve Candidate unless applicable package, source and recognition gates all pass.",
+    "When recognition is possible, include full core/voice/frameworks in all cases and use a new scoped plan with valid deadline and actual provider configuration."
+  ]
+}

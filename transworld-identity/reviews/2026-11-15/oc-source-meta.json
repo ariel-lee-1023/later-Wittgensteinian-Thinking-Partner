@@ -1,0 +1,21 @@
+{
+  "file": "On Certainty (Ludwig Wittgenstein).pdf",
+  "sha256": "32eeea2067935948b7a633011b4fb11d10fd0818303399d3a81312c0d330e24a",
+  "reviewed_pdf_pages": [
+    17,
+    19,
+    20,
+    31,
+    37,
+    47,
+    49,
+    50,
+    61,
+    65,
+    76,
+    84,
+    85
+  ],
+  "ocr_pages": 0,
+  "method": "existing PDF text layer; page probes used for location only"
+}

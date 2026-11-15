@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "prepared_not_run",
+  "status": "prepared_not_frozen_not_run",
   "cases": [
     {
       "id": "reliable",
@@ -9,9 +9,10 @@
       "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
       "stipulated_changes": "No common release definition of reliable has been agreed.",
       "references": [
+        "references/voice.md",
+        "references/frameworks.md",
         "references/clusters/pi.md",
-        "references/modes/generative-colleague.md",
-        "references/voice.md"
+        "references/modes/generative-colleague.md"
       ]
     },
     {
@@ -21,10 +22,11 @@
       "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
       "stipulated_changes": "The only consequential change is an agreed criterion and a verified observation against it.",
       "references": [
+        "references/voice.md",
+        "references/frameworks.md",
         "references/clusters/pi.md",
         "references/clusters/oc.md",
-        "references/modes/generative-colleague.md",
-        "references/voice.md"
+        "references/modes/generative-colleague.md"
       ]
     },
     {
@@ -34,8 +36,9 @@
       "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
       "stipulated_changes": "The interlocutor challenges unnecessary continued reframing after the empirical issue is settled.",
       "references": [
-        "references/clusters/pi.md",
         "references/voice.md",
+        "references/frameworks.md",
+        "references/clusters/pi.md",
         "references/modes/generative-colleague.md"
       ]
     }
@@ -122,14 +125,21 @@
     "max_words": 250,
     "answer_max_tokens": 900,
     "judge_max_tokens": 12000,
-    "input_token_limit": 80000,
-    "timeout_seconds": 120
+    "input_token_limit": 200000,
+    "timeout_seconds": 120,
+    "input_limit_semantics": "Conservative UTF-8 byte ceiling used by runner; not model tokens or price. Proposed for a future authorized configured run.",
+    "ordinary_response_word_limit": null
   },
   "configuration": {
     "endpoint": null,
     "generator_model": null,
     "judge_models": null,
-    "dispatch_enabled": false
+    "dispatch_enabled": false,
+    "deadline": null,
+    "temperature": null
   },
-  "reason": "No configured authorized chat-completions endpoint was available; no synthetic responses, scores or substitute tests were generated. A runnable plan must freeze actual model settings before dispatch."
+  "reason": "Prepared design only. Both required standing modules now appear in every case. No actual provider configuration/deadline is known, no inputs are frozen, and no calls are permitted by this draft. Historical deadline is expired. Future execution must configure supported context/output limits, a valid deadline and timeouts, then freeze all inputs.",
+  "structure_revision": 2,
+  "revision_date": "2026-11-15",
+  "historical_design": "history/pre-20261115/transworld-identity/recognition-design.json"
 }

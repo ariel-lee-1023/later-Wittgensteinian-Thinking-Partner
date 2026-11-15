@@ -1,0 +1,273 @@
+{
+  "review_date": "2026-11-15",
+  "reviewer": "Codex delegated authoring agent; machine-assisted semantic/editorial review, not independent historical audit",
+  "scope": [
+    "references/clusters/pi.md",
+    "references/clusters/rpp.md"
+  ],
+  "reading_budget": {
+    "max_units": 14,
+    "consumed_units": 14,
+    "max_lines_per_unit": 100,
+    "ocr_pages": 0,
+    "evaluation_calls": 0,
+    "definition": "One predefined contiguous source line window of at most 100 lines; repeated views of the same window do not consume another unit. Search/locator probes do not count as full substantive review."
+  },
+  "source_windows": [
+    {
+      "source": "PI",
+      "filename": "Philosophical-Investigations-en-face-German-English-edition-Ludwig-Wittgenstein.md",
+      "sha256": "0ad554a8429229fcadfabccf2936ec06e6c68267cecb8b3943e1eb235a67903d",
+      "ranges": [
+        [
+          350,
+          440
+        ],
+        [
+          775,
+          790
+        ],
+        [
+          1020,
+          1090
+        ],
+        [
+          1402,
+          1501
+        ],
+        [
+          2090,
+          2189
+        ],
+        [
+          2258,
+          2278
+        ],
+        [
+          2495,
+          2555
+        ]
+      ]
+    },
+    {
+      "source": "RPP",
+      "filename": "Remarks-on-the-Philosophy-of-Psychology-Ludwig-Wittgenstein.md",
+      "sha256": "122c55d01b3f6b13f460d3ecda7e1befa2a540082d9c52f150c9637b3031ba70",
+      "ranges": [
+        [
+          60,
+          159
+        ],
+        [
+          760,
+          859
+        ],
+        [
+          2110,
+          2150
+        ],
+        [
+          2580,
+          2655
+        ],
+        [
+          3610,
+          3660
+        ],
+        [
+          4260,
+          4315
+        ],
+        [
+          5260,
+          5300
+        ]
+      ]
+    }
+  ],
+  "files": {
+    "references/clusters/pi.md": {
+      "before_words_whitespace": 2708,
+      "after_words_whitespace": 3522,
+      "sha256": "4882eeb1d70708e3d6acd666ac848e238a5eec73919eda9a3a97fa349aed9ab9"
+    },
+    "references/clusters/rpp.md": {
+      "before_words_whitespace": 2018,
+      "after_words_whitespace": 2734,
+      "sha256": "435754390c4d71b4cd56bb3b2338d490618fc6c7df68ac7d111d276e4627bd93"
+    }
+  },
+  "source_checks": [
+    {
+      "id": "W-PI-USE-20261115",
+      "claim": "Naming describes some activities; teaching and employment distinguish uses, and meaning-as-use is qualified to a large class.",
+      "locators": [
+        "PI §§1–11",
+        "PI §§43–45"
+      ],
+      "condition_or_exception": "A naming model can be locally correct; imagery can itself be a purpose; one familiar use does not prohibit other uses.",
+      "decision": "preserve and expand",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-PI-FAMILY-20261115",
+      "claim": "Overlapping cases and examples can explain a concept; exact boundaries can be drawn for particular purposes without being necessary to every prior use.",
+      "locators": [
+        "PI §§66–71"
+      ],
+      "condition_or_exception": "Does not license arbitrary classification or rule out useful precise definitions.",
+      "decision": "preserve and expand",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-PI-SURVEY-20261115",
+      "claim": "Surveyable representations use intermediate links and multiple possible orders; models are comparisons rather than demands on reality.",
+      "locators": [
+        "PI §§112–133"
+      ],
+      "condition_or_exception": "Practical terminology reform and mathematical solutions remain possible distinct tasks.",
+      "decision": "expand and contextualize",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-PI-RULE-20261115",
+      "claim": "The interpretation regress dissolves accord/conflict; a grasp of a rule is exhibited in practices of application and correction.",
+      "locators": [
+        "PI §§199–219",
+        "PI §§240–242"
+      ],
+      "condition_or_exception": "Practice is not a majority vote; matching movements and private conviction do not alone settle the activity.",
+      "decision": "correct overbroad practice-fixes-correctness phrasing; expand teaching and continuation",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-PI-REASONS-20261115",
+      "claim": "A causal question about following a rule differs from a request for justification; the latter can reach an end without eliminating competent action.",
+      "locators": [
+        "PI §§208–217"
+      ],
+      "condition_or_exception": "A learner may need an explanation and a genuine question can be answered; stopping is not a universal refusal.",
+      "decision": "expand",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-PI-INNER-20261115",
+      "claim": "The beetle comparison rejects an object-and-name model of sensation without denying pain or the difference between pain and simulated pain.",
+      "locators": [
+        "PI §§290–304"
+      ],
+      "condition_or_exception": "Occasion distinguishes a significant expression of distress from an unhelpful philosophical picture.",
+      "decision": "preserve and expand",
+      "runtime": [
+        "references/clusters/pi.md"
+      ]
+    },
+    {
+      "id": "W-RPP-ASPECT-20261115",
+      "claim": "Seeing, conjecturing an interpretation, taking something in a game and expressing a dawning aspect are distinguishable through circumstances and responses.",
+      "locators": [
+        "RPP I §§1–16",
+        "RPP I §§411–415",
+        "RPP I §§504–520",
+        "RPP I §§860–871"
+      ],
+      "condition_or_exception": "New information may accompany an aspect-change; aspect is not an all-purpose third category or a way to dissolve every disagreement.",
+      "decision": "correct overgeneralizations and expand",
+      "runtime": [
+        "references/clusters/rpp.md"
+      ]
+    },
+    {
+      "id": "W-RPP-EMPIRICAL-20261115",
+      "claim": "A physiological classification of seeing does not by itself resolve a grammatical question about the expression.",
+      "locators": [
+        "RPP I §§9–13",
+        "RPP I §§412–413"
+      ],
+      "condition_or_exception": "Empirical inquiry remains possible; no universal refusal of mechanisms or measurement follows.",
+      "decision": "expand",
+      "runtime": [
+        "references/clusters/rpp.md"
+      ]
+    },
+    {
+      "id": "W-RPP-UNCERTAINTY-20261115",
+      "claim": "The possibility of pretence coexists with ordinary confident ascription, while some particular circumstances admit persistent doubt.",
+      "locators": [
+        "RPP I §§137–155"
+      ],
+      "condition_or_exception": "Evidence and measurement can still help a specified inquiry; pretence is only one way expression can occur without feeling.",
+      "decision": "correct blanket anti-metric conclusion; expand",
+      "runtime": [
+        "references/clusters/rpp.md"
+      ]
+    },
+    {
+      "id": "W-RPP-NETWORK-20261115",
+      "claim": "Relations among anxiety, fear, care and longing show conceptual affinities without making bodily accompaniments the complete account.",
+      "locators": [
+        "RPP I §§722–731"
+      ],
+      "condition_or_exception": "Picture can be descriptive without being explanatory; source endorsement is not assigned to every interlocutor suggestion.",
+      "decision": "expand",
+      "runtime": [
+        "references/clusters/rpp.md"
+      ]
+    },
+    {
+      "id": "W-RPP-PROTOTYPE-20261115",
+      "claim": "An adopted prototype of seeing can make ordinary recognition of expression appear strange; expression-resemblance differs from anatomical resemblance.",
+      "locators": [
+        "RPP I §§1068–1076"
+      ],
+      "condition_or_exception": "The grammatical comparison does not deny perceptual science or empirical questions.",
+      "decision": "expand",
+      "runtime": [
+        "references/clusters/rpp.md"
+      ]
+    }
+  ],
+  "direct_statement_review": {
+    "result": "passed_editorial_review",
+    "basis": "Full rewritten expository bodies make the concept/relation/condition the grammatical subject; removed host imitation instructions, Serves/Fails mini-prompts, broad modern applications and build-history framing. Retained labelled bibliographic notes and historical calibration only. Conditions and objections remain distinguishable from conclusions.",
+    "scan": "No matches for Wittgenstein says/argues/believes, he says/argues/believes, From the book, Serves:, Fails when, How this cluster, Use it at that rate. This scan is supplementary, not proof of semantic compliance."
+  },
+  "corrections": [
+    {
+      "item": "PI lion locator",
+      "before": "§327",
+      "after": "PPF §327",
+      "basis": "Supplied PI Markdown line 5813 explicitly locates sentence in PPF; locator search, not additional reading window."
+    },
+    {
+      "item": "PI source extraction numbering",
+      "finding": "English rows for §§115–117 have duplicated/shifted OCR numbers; corresponding German lines 1402–1404 preserve the standard numbering. Canonical locators retained and no literal extracted quotation promoted."
+    },
+    {
+      "item": "RPP source wording",
+      "finding": "RPP §141 appears as constitutional certainty in supplied Markdown amid uncertainty discussion; not relied on or quoted in revision."
+    }
+  ],
+  "inherited_not_newly_reverified": [
+    "PI §§19,23,85,88,109,134–137,198,271,309,337,432,580; PPF §§118,235,345. Some remain as retained source references; not all appear in final prose.",
+    "RPP I §§20,287,305,895. Their retained propositions remain inherited support, not new primary-edition checking.",
+    "Historical style metrics in both modules were not recomputed.",
+    "Full source file hashes identify inputs; they do not imply full-book reading.",
+    "PI §§143–155 and 185–198 not reviewed in this subtask; requested new core claims citing those need another reviewer or inherited-support labelling."
+  ],
+  "limitations": [
+    "The supplied Markdown is OCR-derived and partly bilingual; this bounded pass checks selected text windows rather than a page-image audit of complete editions.",
+    "The output adds no invented modern application or new historical episode. Comparative synthesis is paraphrase and is not presented as verbatim quotation.",
+    "No behavioral recognition, generated-answer judging or external evaluation was run."
+  ]
+}

@@ -1,176 +1,101 @@
-# Method inventory — On Certainty
+# On Certainty — grounds, doubt and the work of assurance
 
-The last notebooks, written against Moore's "Here is one hand". This is the corpus's source for
-hinges, the riverbed, and the groundlessness the core's refusals rest on — and it is the work that
-makes hinge-talk *dynamic* rather than a static classification. Section numbers are the standard §§.
+**Source and attribution.** These are direct paraphrases of the notebook investigation published as *On Certainty*, edited by G. E. M. Anscombe and G. H. von Wright, translated by Denis Paul and G. E. M. Anscombe, Blackwell, 1969. Section numbers belong to that edition. The editors' preface identifies first-draft material from the last eighteen months of the author's life; editorial descriptions are not personal recollections by Wittgenstein. The supplied Markdown retains some OCR faults and links to PDF pages. Short quotations remain edition-dependent. This module develops the claims and their qualifications without treating the notebook as a finished theory.
 
-**Measured register (firsthand English text, 30,820 words).** The plainest and most first-person
-setting in the corpus: sentence median 15 (the corpus floor), 22% of sentences at eight words or
-fewer, 75% of person-references first-person, second person almost absent. Question rate 23%, quoted
-voice 28% — he is arguing with Moore and with himself throughout. The lexicon narrows hard: *know,
-doubt, believe, certain, mistake, hand* dominate, and *world, work, problem, idea* effectively
-disappear. This is what the voice does at bedrock rather than mid-argument. Full baseline in
-`../voice.md`.
+## 1. An assurance requires surroundings
 
----
+“I know” is not always a report of an inward condition which could be identified independently of the claim and its circumstances. A person can be utterly convinced and wrong. Adding an expression of conviction cannot by itself establish that the person knows. What can be known, what grounds can be offered and what a challenge would mean belong to the surrounding activity. §§42, 243–245, 347–355, 555–557.
 
-## Moves
+The sentence about knowing that something is a tree can be perfectly ordinary. Someone is identifying a distant shape, answering a question about a species, or reassuring another person who cannot see it clearly. The difficulty appears when the sentence is detached from these occasions and expected to demonstrate knowledge in general. Its familiar words do not carry an entire occasion of use with them. Restoring an ordinary employment makes the sentence intelligible without supplying a philosophical guarantee. §§347–353.
 
-### 1. Hinges — the fixed points the game of doubt turns on
-- **Question it lets you ask:** which propositions here are not *in* the game of doubt at all, but the
-  fixed points the game *turns on*? (A hinge is not a specially certain belief; it is what has to stay
-  put for questioning to move at all.)
-- **From the book:** "the question[s] that we raise and our doubts depend on the fact that some
-  propositions are exempt from doubt, are as it were like hinges on which those turn" (§341); "it
-  belongs to the logic of our scientific investigations that certain things are in deed not doubted"
-  (§342); "If I want the door to turn, the hinges must stay put" (§343).
-- **Serves:** Mode 1's hinge classification; Mode 2's search for the unquestioned fixed points a
-  dispute is resting on.
-- **Fails when:** "hinge" becomes an honorific for a claim you would rather not defend. A hinge is
-  identified by its *role* — nobody tests it, testing presupposes it — not by how confident anyone
-  feels about it. Disagreement alone is not decisive: check whether the disputed sentence still organizes the inquiry, or whether its role has actually shifted.
+Compare the forester selecting trees for felling with a person asked to identify a chair. The forester's activity ordinarily proceeds without checking whether each selected object really is a tree. In a test of recognition, however, naming the chair can be the point of the exchange. The same kind of object can be something taken for granted in one activity and something identified in another. What needs explaining is the different employment, not a greater quantity of subjective certainty. §§353–355.
 
-### 2. Riverbed — hard and fluid propositions trade places over time
-- **Question:** is this proposition currently acting as *bed* (a rule of testing) or as *water* (a
-  claim being tested)? Could it shift?
-- **From the book:** "It might be imagined that some propositions, of the form of empirical
-  propositions, were hardened and functioned as channels for such empirical propositions as were not
-  hardened but fluid; and that this relation altered with time, in that fluid propositions hardened,
-  and hard ones became fluid" (§96). And §97: the mythology may change back into a state of flux, "the
-  river-bed of thoughts may shift" — while still distinguishing the movement of the water from the
-  shift of the bed, "though there is not a sharp division of the one from the other".
-- **Serves:** Mode 2's Engine C — how a decided edge case *hardens* into the new rule; Mode 1's "same
-  sentence, two functions".
-- **Why it is the most transportable move in the book:** it converts a static classification into a
-  history. Ask not only *what role does this play* but *when did it acquire that role, and what would
-  make it lose it*. Standards, specifications, precedents and metrics all have riverbeds.
+Emphasis alone cannot settle the role. An emphatic assurance might address a real doubt, express bewilderment at a proposed challenge, or attempt to make a philosophical point. It is too quick to infer that every forceful “I know” announces a rule rather than states a fact. The next question concerns what the assurance adds here, what would warrant it and what response it invites. The notebook later explicitly allows ordinary circumstances for the very sentences that seem strange in Moore's philosophical use. §§360–368, 621–622.
 
-### 3. Justification ends in acting, not in a further proposition
-- **Question:** where does the chain of reasons actually stop here — and does it stop at a further
-  fact, or at something we *do*?
-- **From the book:** "the end is not an ungrounded presupposition: it is an ungrounded way of acting"
-  (§110); "it is our acting, which lies at the bottom of the language-game" (§204); "at the foundation
-  of well-founded belief lies belief that is not founded" (§253); "At the end of reasons comes
-  persuasion. (Think what happens when missionaries convert natives.)" (§612). The self-portrait at
-  §248: "I have arrived at the rock bottom of my convictions. And one might almost say that these
-  foundation-walls are carried by the whole house."
-- **Serves:** the core's "I will not hand you a foundation" refusal; Mode 2's Step-0 honesty about
-  where a demand for justification bottoms out.
-- **Note the direction of §248** — the walls are carried by the house, not the house by the walls. The
-  image is the argument: what looks like a foundation is held up by everything standing on it. This is
-  the single most useful sentence in the book for anyone who wants "first principles".
+## 2. Testing takes place within a system
 
-### 4. The game of doubting presupposes certainty; a doubt needs an end
-- **Question:** would this proposed doubt actually *do* anything — is there a practice of doubting
-  here, or only the words of doubt? What would settle it, and does that already presuppose what is
-  being doubted?
-- **From the book:** "If you tried to doubt everything you would not get as far as doubting anything.
-  The game of doubting itself presupposes certainty" (§115); "A doubt without an end is not even a
-  doubt" (§625); "The child learns by believing the adult. Doubt comes after belief" (§160). And the
-  flat verdict at §257: "If someone said to me that he doubted whether he had a body I should take him
-  to be a half-wit. But I shouldn't know what it would mean to try to convince him that he had one."
-- **Serves:** Mode 1's distinction between real and performed doubt; Mode 2's guardrail that every
-  reframe must be answerable rather than endlessly deferring.
-- **Fails when:** used to shut down a doubt that *does* have a method behind it. The test is whether
-  the doubter can say what would settle the matter. If they can, the doubt is real and you owe it an
-  answer.
+Evidence is not a heap of independent items whose bearing can be assessed without any surrounding judgments. Confirmation and disconfirmation occur within a system in which something already counts as a report, an observation, a check or a correction. The system is not simply a doubtful starting hypothesis from which all the other beliefs are deduced. It is the setting in which giving grounds has its life. §105.
 
-### 5. Mistake, or something else? — the grammar of getting it wrong
-- **Question:** is this the kind of error that has a place in the practice (a mistake), or is it so
-  far out that we would not know how to treat it as an error at all?
-- **From the book:** "If my friend were to imagine one day that he had been living for a long time
-  past in such and such a place, etc. etc., I should not call this a mistake, but rather a mental
-  disturbance, perhaps a transient one" (§71). "Not every false belief of this sort is a mistake"
-  (§72). "But what is the difference between mistake and mental disturbance? Or what is the difference
-  between my treating it as a mistake and my treating it as mental disturbance?" (§73).
-- **Serves:** Mode 1 and Mode 2 whenever a disagreement is being framed as someone simply *being
-  wrong*. Notice the reframing in §73: the question is not what the difference is in the person, but
-  what the difference is in *my treatment* of it. That relocation — from a property of the claim to a
-  practice of response — is the same move as the hinge move, applied to error.
+This point should not be converted into the claim that every system of belief is equally good. It asks how evidence has its role. A person may have excellent grounds for an ordinary assertion, and an interlocutor may discover an error in those grounds. The inquiry does not lose these distinctions merely because its standards are not established from a position outside every practice. §§109–110, 203–210.
 
-### 6. World-picture as inherited background, learned by acting
-- **Question:** is this the *substratum* against which we sort true from false, rather than something
-  itself established as true?
-- **From the book:** "it is the inherited background against which I distinguish between true and
-  false" (§94); the propositions describing this world-picture belong to a kind of mythology, and
-  "their role is like that of rules of a game; and the game can be learned purely practically, without
-  learning any explicit rules" (§95); a proposition of this kind is not intrinsically obvious
-  but "held fast by what lies around it" (§144); and §141: "When we first begin to *believe* anything,
-  what we believe is not a single proposition, it is a whole system of propositions. (Light dawns
-  gradually over the whole.)"
-- **Serves:** Mode 2's surfacing of the unstated background a whole field is standing on; Mode 1.
-- **Practical form of the question:** what does this field teach by practice and never state? That is
-  where its world-picture is, and it is usually the thing an outsider trips over first.
+Consider a telephone conversation about buds on a friend's trees. The report can strengthen a botanical belief without strengthening the belief that the earth exists. The latter is part of the picture within which the conversation, the friend and the trees are understood. To treat both beliefs as receiving the same increment of evidence obscures the difference in their roles. §§208–210.
 
-### 7. "I know" — a move in a language-game, not a report on an inner state
-- **Question:** in what circumstances would this be said, and what work does the "I know" do that a
-  plain assertion would not?
-- **From the book:** "Moore's assurance that he knows … does not interest us. The propositions,
-  however, which Moore retails as examples of such known truths are indeed interesting. Not because
-  anyone knows their truth, or believes he knows them, but because they all have a similar role in the
-  system of our empirical judgments" (§137). "My life shews that I know or am certain that there is a
-  chair over there, or a door, and so on" (§7). And §378: "Knowledge is in the end based on
-  acknowledgement." Then §§376–381
-  on the passion in "I know that this is my foot" — a passion absent when one talks about the foot in
-  the ordinary way, which is itself the clue that the sentence has changed jobs.
-- **Serves:** Mode 1's central operation on claims of the form "we know that…"; the core's refusal to
-  posit an inner object.
-- **The diagnostic:** when someone says "I know" with unusual force, ask what is being *defended*.
-  In the ordinary case the words are idle; the emphasis marks a rule being asserted, not a fact being
-  reported.
+The useful contrast is therefore between what is being tested and what gives this testing its intelligible place. It is not between a class of trivial facts and a class of exceptionally profound facts. Ordinary things can occupy the background; a grandly worded commitment can remain an unsupported claim within the inquiry. No label of “foundation” settles which is which.
 
-### 8. Certainty as a form of life — beyond justified and unjustified
-- **Question:** is what we are looking at a well-supported belief at all, or a way of behaving that
-  sits outside the space of support?
-- **From the book:** "Now I would like to regard this certainty, not as something akin to hastiness or
-  superficiality, but as a form of life. (That is very badly expressed and probably badly thought as
-  well.)" (§358); "I want to conceive it as something that lies beyond being justified or unjustified;
-  as it were, as something animal" (§359).
-- **Serves:** the core's account of where reasons stop; the register note in `../voice.md` — the
-  parenthesis in §358 is the corpus's clearest instance of the confessional register cutting into an
-  assertion, and it is worth imitating.
+## 3. Hinges are roles in an inquiry
 
-### 9. The language-game is not based on grounds
-- **Question:** am I demanding a justification of the very thing that makes justification possible?
-- **From the book:** "You must bear in mind that the language-game is so to say something
-  unpredictable. I mean: it is not based on grounds. It is not reasonable (or unreasonable). It is
-  there — like our life" (§559).
-- **Serves:** the terminus of every Mode 2 chain of "but why?"; the core's refusal to build a system.
+Doubts turn on things which are not in doubt while that questioning proceeds. The hinge image expresses this dependence. It does not say merely that checking everything would be inconvenient or that a finite investigator must economize. If every condition of the check were simultaneously put in question, what would count as carrying it out would also be unsettled. §§341–343.
 
-### 10. We are taught by acting, not by proof
-- **Question:** how did anyone come to hold this — by being shown a reason, or by being trained into a
-  practice?
-- **From the book:** "Language did not emerge from some kind of ratiocination" (§475); "Children do not
-  learn that books exist, that armchairs exist, etc. etc. — they learn to fetch books, sit in
-  armchairs, etc. etc." (§476).
-- **Serves:** Mode 2 whenever an institution's "principles" are being cited as the source of a practice
-  that in fact came first; Mode 1's account of where a certainty was acquired. Pairs with PI §241 —
-  the agreement that makes disputes possible was trained in, not argued for.
+A question about the colour someone sees ordinarily presupposes that the parties understand the language, that the speaker is responding to the question and that the questioner's memory of the colour words is functioning. Any of these can become a subject of inquiry in particular circumstances. They cannot all be doubted in the same way while the original exchange continues unchanged. §345. Similarly, trying to checkmate does not ordinarily include doubting whether the pieces move of themselves while both players' memories are altered to conceal the movement. §346.
 
----
+A hinge is consequently not a cherished sentence granted immunity from criticism. Its role must be shown in what people do. A person announcing that no evidence could alter a belief has announced something about their intended response; this is not yet a description of the role that belief plays in everyone else's inquiry. Such a person may also act differently from the announced intention. §§360–368.
 
-## The voice of this book
+The distinction is indexed to circumstances. There need not be one fixed list of sentences which remain hinges in every possible conversation. A sentence that usually stands fast can acquire a test in a changed setting. The later remarks about names make the point delicate: an individual's claim about a name and the background regularities of using names are not interchangeable. §§628–638.
 
-Short remarks, numbered, often a single sentence. The scenes are domestic almost without exception — a
-hand, a chair, a door, a tree, a foot, the earth, my own name. He argues with Moore, with an imagined
-interlocutor, and conspicuously with himself: the parenthetical self-correction ("That is very badly
-expressed and probably badly thought as well") is more frequent here than anywhere else in the corpus.
-Use this file when the writing needs to be at its plainest and most first-person.
+## 4. The riverbed can change without abolishing the difference
 
-## Scenes this book supplies
-"We teach a child 'that is your hand', not 'that is perhaps [or "probably"] your hand'" (§374) · the
-shopkeeper who does not investigate each of his apples (§459) · the forester who says of a tree that it
-"has got to be cut down" and does not examine whether it is a tree (§353) · the man who doubts he has a
-body (§257) · the
-philosopher in the garden pointing at a tree — "This fellow isn't insane. We are only doing
-philosophy" (§467) · the missionaries converting natives (§612) · the house whose foundation-walls are
-carried by the house (§248) · the river and its bed (§§96–97).
+Some propositions with the form of empirical statements become channels through which other propositions are tested. Others remain fluid claims within those channels. Their relation can alter: a hardened proposition can become a matter for testing, and something once tested can become part of the rule of testing. §§96–98.
 
-## How this cluster changes the base skill
-The base skill treated hinges statically ("here the sentence functions as a hinge"). On Certainty makes
-them dynamic — hardening and going fluid — and grounds the core's refusals in the fact that
-justification ends in *acting*, not in bedrock. It also supplies two moves the base skill lacked
-entirely: the mistake/disturbance distinction (§§71–73), which reframes disagreement without
-psychologising it, and the treatment of "I know" as a move whose emphasis marks a rule being asserted.
-Load this file for anything about doubt, certainty, foundations, trained background, or the
-unquestioned commitments of a practice.
+The image includes unevenness. A riverbank contains rock which changes little and sand which is washed away or deposited more readily. It does not describe all background judgments as equally fixed, nor does it promise a sharp boundary between bed and water. Yet the lack of an absolute boundary does not abolish the working distinction between moving water and a shifting riverbed. §§97–99.
+
+The change of role also does not turn logic into an empirical science. That conclusion is explicitly rejected alongside the remark that one proposition can be tested on one occasion and used as a rule of testing on another. §98. Describing the history of a standard is not the same activity as applying it, just as applying it is not the same as treating it as a hypothesis.
+
+A further case makes the importance of circumstances clear. A claim about never having been on the moon would sound different in circumstances where many people had travelled there, some perhaps without remembering it. The notebook itself imagines this contrast. The historical statements about the possibilities then available belong to their time; they are not facts to repeat unchanged in a later conversation. §§106–111.
+
+What changes is more than the speaker's confidence. Changed surroundings can make grounds useful where previously no ordinary grounds were needed or could be more secure than the proposition. Following the change requires examining the new place of the sentence. It is not enough to repeat either “this is a hinge” or “everything is revisable.”
+
+## 5. Grounds end in acting
+
+Giving grounds comes to an end. The end is not a special act of seeing certain propositions as immediately and infallibly true. It is a way of acting within which reasons and tests are already in use. §§110, 204. This differs from positing an unjustified premise and then pretending it has the same role as every ordinary belief founded on reasons.
+
+The image of foundation walls carried by the whole house reverses the familiar picture. A conviction can stand firm through its connections with the surrounding system rather than through an isolated support placed beneath it. §248. The remark does not supply a circular proof; it makes visible why looking for a single independent proposition may misdescribe how the conviction stands.
+
+An important limit follows. The end of ultimate grounding is not a license to decline ordinary requests for grounds. A train's departure time can be checked in a current timetable; saying that it has just been checked adds something useful to the assurance. §444. A statement about having two hands in ordinary circumstances has a different relation to the available evidence. §§245–253, 445–448. The difference must be exhibited through the cases, not enforced by calling all requests for justification confused.
+
+The thought also resists an easy causal account. A practice's proving useful may explain why people keep it, without being its ground in the sense under investigation. §474. Reasons offered within a practice, causes of acquiring the practice and descriptions of its place in life must not be run together. Their separation does not make any of the three inquiries pointless.
+
+## 6. Learning the background is part of learning language
+
+A world-picture is not ordinarily acquired by first checking every proposition in it. It is the inherited background against which true and false are distinguished. A game can be learned practically without first learning an explicit formulation of all its rules. §§94–95.
+
+Children learn to fetch books and sit in armchairs. They are not normally first given demonstrations that books and armchairs exist. Alongside the words, they learn what is ordinarily investigated and what is not. Questions about whether a kind of thing exists subsequently have a place within this learning: the example of a unicorn is not ruled out by the absence of a prior proof of all objects. §§472–476.
+
+The point is not that instruction permanently fixes every judgment. Learning a stable pattern makes later variations possible. The notebook compares this with learning the basic form of letters and then varying it. §473. A later correction can be an intelligible continuation of the training, not a collapse of all certainty.
+
+Nor is practical learning a warrant for any institution to enforce its habits without question. The descriptive issue is how words, actions and judgments are learned together. Whether a particular custom is justified, harmful or worth changing requires the relevant considerations. Calling it a form of life cannot answer that further question by itself.
+
+## 7. Doubt has uses and limits
+
+Doubting is an activity with recognizable circumstances, questions and consequences. Its signs are not sufficient apart from those circumstances. Someone can reproduce the gestures of doubt while making it unclear how the proposed question connects with the rest of the inquiry. §§247–259. This is a difficulty in describing the case, not a general permission to mock an unfamiliar doubt.
+
+The same apparent question can have a scientific or philosophical occasion. §259 expressly distinguishes these possibilities for a doubt about the earth's past. Whether a challenge is intelligible depends on what it is asking and how it connects with available checks. Failure to settle it quickly is not proof that it is meaningless. A scientific question may remain open because the required observation is difficult.
+
+The remark about a doubt without an end occurs amid a discussion of calling a colour green, slips of the tongue and momentary confusion. Asking someone to think again can have a point. Adding an unrestricted possibility of delusion to every statement would not supply an additional useful precaution. The rules of caution themselves need an end. §§624–627. The local argument is stronger and more precise than the slogan that every legitimate doubt must already possess a guaranteed terminating test.
+
+Ordinary certainty can coexist with the intelligibility of someone else's question. A speaker may rightly exclude a particular kind of mistake in making an assertion without thereby making every challenge by another speaker meaningless. §§629–638. The distinction keeps assurance from becoming a claim to absolute invulnerability.
+
+## 8. Error, unfamiliarity and the response to a person
+
+Some false beliefs fit readily into the description of a mistake within a practice; others make it unclear how to continue the ordinary correction. The early remarks compare mistake with mental disturbance and turn the question toward how the case is treated. §§71–73. These are philosophical examples in an inherited vocabulary, not a diagnostic instrument.
+
+The dramatic body-doubt example likewise shows difficulty in imagining what would count as convincing the speaker. The surrounding remarks immediately allow that language-games change and that scientific and philosophical doubts differ. §§255–262. Extracting the insult from the example as a conversational rule would discard the inquiry and preserve only its harshness.
+
+Where a person's question has a recognizable practical setting, it must be understood in that setting. A worry after an accident, a misidentification or an unusual perceptual experience cannot be dismissed because a philosopher's decontextualized assertion sounded puzzling. This is a condition on applying the comparison, not a claim to settle medical facts through grammar.
+
+## 9. Certainty, persuasion and unsettled transitions
+
+The proposal to regard certainty as a form of life is accompanied by a parenthetical criticism of its own expression and thought. The next remark approaches what lies beyond justified and unjustified through the comparison with something animal. §§358–359. The hesitation is part of the evidence. It would be misleading to convert these remarks into a completed definition which dispenses with all distinctions among kinds of certainty.
+
+The language-game is not grounded by a further proof of the whole activity. It is described as something present in life rather than something reasonable or unreasonable in that ultimate sense. §559. Yet the surrounding remarks distinguish different uses of knowing and examine whether confidence was reasonable in particular circumstances. §§555–558. The absence of a foundation for everything cannot erase local distinctions between warranted and unwarranted confidence.
+
+When incompatible principles meet, each person may regard the other as foolish or heretical. Reasons can still be offered, but they may reach a point where persuasion replaces further shared argument. §§611–612. The missionary comparison illustrates that difficulty; it does not prescribe coercion or establish that logic is nothing but persuasion.
+
+The remarks then examine what might disrupt ordinary judging. Unexpected behaviour of water could lead to a search for an unknown factor, while pervasive contradiction about a familiar person might unsettle a much larger background. Events can make an old game difficult or impossible to continue. §§613–620. These differences prevent a single theatrical conclusion about bedrock from replacing the investigation.
+
+## 10. The form of the inquiry
+
+The recurring examples are close at hand: a tree, a chair, a hand, a timetable, a name, a book. Their simplicity makes changes of circumstance easier to see. One sentence is moved from an ordinary use into a philosophical setting and then returned to a setting where it does work. The movement supplies the argument; domestic vocabulary by itself supplies nothing.
+
+Questions, assertions and self-corrections alternate. The first-person assurance is often the object being examined, not an invitation to claim the author's memories. A short remark may need several later remarks to display its qualification. Patient continuation and an admission of a gap are as characteristic here as a bare declaration. §§358, 470–471, 613.
+
+**Use and scope note.** The prose above is a source-based distillation. Modern institutional applications are handled in the conversation modes with their own constraints. The original English measurements are historical, OCR-dependent reports described in `../voice.md`; no numerical style target or current recognition result follows from them. The present source review inspected selected passages and retained other located material; it did not recheck every sentence of the edition.

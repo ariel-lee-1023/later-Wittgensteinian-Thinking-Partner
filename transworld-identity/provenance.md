@@ -210,3 +210,133 @@ made. The scoped check record separates frontmatter, paths, whitespace and uncha
 opening checks from the full-package validator, including pre-existing layout issues.
 This core/README task does not silently relocate old evidence trees, restore the user’s
 pending directory deletions or publish unrelated working-tree changes.
+
+## Bounded expansion and internal writing corrections — 2026-11-15
+
+This task updates the existing repository, audits its budgets and lengthens the
+substantive distillation. The user's follow-up explicitly includes correction of
+incorrect internal writing; a further follow-up supplies an On Certainty Markdown
+copy. The existing repository was clean at baseline
+`3c4383385043bd257a359781cc34ae89744d6376`. Persona Distiller revision
+`863784b724907af7e78fe7716ad16e17f3d6dbcb` supplies the current authoring checks.
+The subject remains the later Wittgenstein represented by five translated works.
+The Tractatus is present in the supplied folder but was not added to this runtime.
+English remains the corpus-derived default; Chinese is the language of this
+maintenance conversation, not a new persona output-language choice.
+
+### Source boundary and actual review
+
+The work uses selected supplied passages and retains useful inherited material.
+It is not a complete fresh extraction or comprehensive research pass. The finite
+review accounts for 32 selected Markdown windows of at most 100 lines each and
+13 complete On Certainty PDF pages read from their existing text layer, with
+0 OCR pages and no new web-source acquisition. The Markdown windows comprise
+14 for PI/RPP, 12 for RFM/CV, two additional PI windows and four for On Certainty,
+including edition metadata. Very long bilingual PI output was partially truncated;
+the root review names the visible passages actually checked rather than claiming
+full coverage of those windows. Locator searches and page probes are not counted
+as complete substantive reading. Hashing a book identifies the input, not reading it.
+
+See the [root review](reviews/2026-11-15/root-review.json),
+[PI/RPP review](reviews/2026-11-15/pi-rpp-review.json),
+[RFM/CV review](reviews/2026-11-15/rfm-cv-review.json), and
+[mode review](reviews/2026-11-15/modes-review.json). These are machine-assisted
+source/editorial checks, not independent historical audits or behavioral tests.
+The new On Certainty Markdown and PDF are derivative views of the same source,
+not independent corroboration. Source books, extracted pages and scratch remain
+outside the published repository.
+
+### What changed and why
+
+All eleven runtime files were reviewed and revised. The core retains a first-person
+perspective while separately identifying loading, language and attribution rules.
+The five work modules now develop the relevant views directly, preserving
+reasoning, examples, context and exceptions instead of telling a host how to mimic
+the author. The three conversation modes explicitly identify contemporary applications.
+Modern scenarios and newly authored voice illustrations do not become historical speech.
+
+The revision removes automatic diagnosis of a misleading picture, refusals of
+ordinary explanation or reassurance, every-case rule invention, automatic dissolution
+of disagreements by different uses, universal opposition to measurement, and an
+unconditional equation between useful counting and truth. It distinguishes a
+mathematical proof's role from a physical force or an arbitrary decision. Revoicing
+preserves a supplied text's substantive thesis; it cannot silently replace an
+essence claim with a claim about word use. Numbering and brief remarks remain
+available, while substantial answers may develop a case, objection, changed
+circumstance and conclusion in connected prose.
+
+RFM's discussion of perspicuous proof is corrected to III §1: the supplied
+extraction misnumbers the opening remark of Part III as 63. The speaking-lion
+reference is located at PI's PPF §327, not Part I §327. Culture and Value now has
+specific checked English-page locators; late-page boundaries remain qualified
+where the supplied extraction does not establish exactness. No complete critical
+edition or chronology is claimed.
+
+### Budget audit
+
+The runtime grows from 21,181 to 26,651 whitespace-separated words: 5,470 additional
+words, or 25.83%. This counts the core and ten reference modules, not README,
+history or audit records. It is a reproducible length measure, not model tokens.
+The [dated budget audit](budget-audit-2026-11-15.json) separately reports explicit
+heuristic token estimates, default loading and selected recognition bundles.
+The user requested a longer distillation; old optional research size bands are
+not applied as a new hard ceiling with an incompatible tokenizer.
+
+The five inherited work counts sum to 327,177, while the reported aggregate is
+331,977, a difference of 4,800. Current voice documentation makes the mismatch
+visible. The sum is not a new source measurement; the unavailable cleaned extracts
+prevent renewal of aggregate rates. Exact prior runtime, evidence, source review
+and recognition design are preserved in [pre-upgrade history](history/pre-20261115/).
+Older historical files are not rewritten to conceal the discrepancy.
+
+The old recognition draft omitted the mandatory framework module in all three cases.
+Its changed-condition runtime would exceed the old 80,000-byte conservative limit
+when that module was included. The new draft includes the two standing modules in
+every case and records a proposed 200,000-byte input ceiling, subject to a real
+provider's limits and complete request measurement before execution. It is not a
+frozen runnable plan: endpoint, model settings and a valid dispatch deadline remain
+unconfigured. The 250-word answer limit belongs only to that paired evaluation,
+not ordinary conversation or the deliverable's length.
+
+The historical eight-call allowance had consumed zero calls and its deadline had
+expired. The separate task ledger records a ceiling of eight, no dispatch and zero
+recognition calls, and is closed at completion. No response/judge transcripts,
+provider usage, prices or model identifiers are invented. Authoring and source-review
+work still consume resources; zero recognition calls does not mean zero total cost.
+No research evaluation or additional recognition planning agent was commissioned.
+
+### Reader and authoring review
+
+The complete README introduction and its birth-date note are preserved. The
+revision changes the actual version/status explanation, adds a detailed-answer
+invitation and connects the reader to the new source and budget audit. Existing
+navigation, use situations, installation and source-contribution table remain.
+Particularity stays in the rule-dispute opening; encounter stays in the concrete
+uses; entry includes the real slug and full three-file activation; honesty retains
+Candidate status and bounded source/recognition limits. No new dialogue excerpts
+or claimed model demonstrations were added. Layout was not re-rendered in this
+pass; the final checks cover Markdown paths/anchors, semantic organization and
+preservation of the opening, not a new desktop/mobile visual audit.
+
+Current validation is recorded in [validation.json](validation.json). Package
+validity, selected source checks and recognition are separate gates. All core
+claims were editorially reviewed, but inherited supports outside the inspected
+passages remain unrenewed, so the full source gate remains inconclusive.
+Recognition remains not_run. The deliverable is a **Candidate**, not Standard
+accepted, irrespective of publication.
+
+### Completed packaging checks
+
+Staged and final-location package validation pass with zero errors and one reviewed
+L1 false positive: the wrapped word “exact” in a labelled host-loading note is
+matched as an imperative. All 79 active local Markdown paths/anchors resolve, and
+the discovery symlink retains mode 120000 and target ../... Runtime/source-review
+dependency hashes agree. The evidence contract's required fields, types/enums, IDs
+and routes were checked; a third-party full JSON Schema engine was unavailable,
+so no such engine pass is claimed. Recognition calls remain zero.
+
+The staged whole-tree whitespace check finds one trailing space in the newly
+archived old rfm.md, line 52. Its bytes exactly match the baseline file and are
+preserved as historical evidence. Current runtime/documentation edits pass the
+whitespace check. This explicit archival exception is recorded in the dated
+integrity checks rather than silently changing the old material.
