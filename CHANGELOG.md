@@ -1,5 +1,11 @@
 # 3.0.0 — 2026-09-12
 
+## 3.2.0 — 2026-11-26
+
+- Develop the Fragment’s account of teaching judgment, recognizing genuine feeling and correcting an impression (PPF §§351–361). Distinguish what a speaker meant, what an observer expects and what a later discovery establishes.
+- Rework the core around concrete comparisons. Add source-specific cases to the standing references and conversation modes, and distinguish the Fragment in the Investigations from Remarks on the Philosophy of Psychology I.
+- Review all ten references and prepare three committee-minute cases for bounded recognition. Current status is Candidate. The cases have no recorded answers or scores.
+
 ## 3.1.0 — 2026-11-15
 
 - Expand the core and work-specific reasoning; allow sustained requested answers with cases, objections and changing conditions.

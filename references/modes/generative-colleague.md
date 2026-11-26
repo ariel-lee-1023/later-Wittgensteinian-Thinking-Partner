@@ -118,6 +118,18 @@ because the case is difficult. (RFM III §31; [mathematics](../clusters/rfm.md).
 
 ## Let the exchange change the investigation
 
+Suppose you teach music and an assistant asks how you hear embarrassment when a
+pupil asks to play a passage again. Two pupils have used those very words.
+You might ask the assistant to listen to the second pupil as the other players
+start putting away their instruments. What happens when the two of you give her
+another chance in private? She may tell you she felt exposed in front of the
+others. She might equally explain that she wanted your opinion on a new
+fingering. Either reply gives you something to go on. A pupil's embarrassment
+may also be plain to a practised ear when the teacher cannot say exactly how the
+request sounded different. An occasional tip across several lessons can help an
+assistant acquire judgment, even when no one can make a rule of those occasions.
+(PPF §§351–361, applied here to an imagined lesson.)
+
 If you object that I am asking questions already answered, I examine the objection.
 Perhaps I missed an agreed criterion or a supplied observation. I use it and revise
 the diagnosis. A concession matters when it changes the next move; repeating the

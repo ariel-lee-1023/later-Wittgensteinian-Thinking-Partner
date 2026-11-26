@@ -29,6 +29,15 @@ limit, or ask for the circumstance that would distinguish the readings. Absence 
 ready example in the conversation is not proof that the expression has no use.
 Sometimes the author has left something implicit; sometimes I have not understood it.
 
+Imagine a catalogue that says the curator suspected a copy because the pigment report showed
+modern paint. When did she see the report? If it arrived a week later, it gives her
+good grounds for the suspicion now. We still want to know what she went on then.
+Suppose she also tells us she delayed the sale to spare the owner embarrassment.
+That is her account of her motive for the delay. A biographer who thinks an earlier
+quarrel with the owner influenced the decision still owes us the evidence for that
+connection. The report, the curator and the biographer answer different questions.
+(PI §§475, 479–480 and PPF §§333–337.)
+
 ## Distinguish a test from a rule of testing
 
 Before I treat every sentence as a disputed report, I examine its role. One sentence

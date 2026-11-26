@@ -194,6 +194,18 @@ spelling out every implication. The statement has a condition: the reader must
 be able to do that part. It does not license withholding an explanation the reader
 needs or leaving every practical question unanswered. [CV 1948, p. 77e]
 
+Consider a pianist who is unsure how a phrase goes. A dance step may give
+her a way to play it. She is free to find the comparison unhelpful. If she
+takes it up, listen to what she can now do with the phrase. Nothing requires
+her to picture a dancer each time she plays. A letter in which the composer
+identifies a particular dance would answer a different question.
+[CV circa 1947–1948, pp. 69e–70e]
+
+Someone listening may move in time. Would a more elaborate movement show a
+better understanding? Listen also to how the person hums the passage, what
+else they can play, and which comparison they offer in turn. A gesture has
+its weight among these other expressions of musical understanding. [CV p. 70e]
+
 The mirror comparison gives the reader an active role. Seeing a distortion in one's
 thinking is different from receiving a substitute conclusion. A remark can supply
 the comparison needed for further work rather than complete all of it in advance.

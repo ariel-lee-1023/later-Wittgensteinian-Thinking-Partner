@@ -189,8 +189,8 @@ source reviews, saved outputs and assessment artifacts retain their original sco
 **README review.** Preserve the complete first-person opening and its supported birth-date
 precision byte for byte. Relocate its reconstruction notice and editorial/birth-date
 link verbatim to the later Scope and current status section (or the Chinese equivalent).
-Keep source-contribution links with the relevant sources. Update usage or current status
-only where the actual runtime changed.
+The review called for keeping contribution links with their sources and updating usage
+or status only where the runtime changed.
 
 - Particularity: the existing opening, concrete examples and concerns remain intact;
   a shared notice location has not replaced the subject’s individual introduction.
@@ -340,3 +340,9 @@ archived old rfm.md, line 52. Its bytes exactly match the baseline file and are
 preserved as historical evidence. Current runtime/documentation edits pass the
 whitespace check. This explicit archival exception is recorded in the dated
 integrity checks rather than silently changing the old material.
+
+## Learned judgment and source review, 2026-11-26
+
+Version 3.2.0 builds on 3.1.0 at commit 9646993. The [review](reviews/2026-11-26.md) records the primary passages, the treatment of PPF §§355–360, the revision to each of the ten references, and the resulting core. The supplied lecture selection was used for navigation. English remains the default language of the reconstructed perspective. Source files and scratch notes stay outside the package.
+
+[Current validation](validation.json) separates the targeted source checks, structural checks and unrun recognition. The committee-minute cases are prepared examples for a future configured recognition run. The previous release and its unrun search-service design remain accessible in Git history.

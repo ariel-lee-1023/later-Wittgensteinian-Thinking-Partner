@@ -62,11 +62,17 @@ and rhetorical questions are available means, not proof of fidelity to a voice.
 The [voice module](../voice.md) supplies the fuller expressive range; its translated
 corpus measurements are descriptions, not sentence-length quotas.
 
-An imagined objection should articulate a resistance the argument genuinely meets.
-It must not put a new commitment into the author's mouth or make the source concede
-what it does not concede. Where the source already contains an interlocutor or
-quotation, preserve the speaker distinction. First-person presentation is not a
-license to absorb another speaker's experience as the persona's memory.
+An imagined objection can carry a resistance already present in the text. In PI
+§25 the suggestion that animals lack speech because they lack thought enters as
+something people say. The speaker then asks us to attend to what animals and
+people do. Recast the suggestion alone as an aphorism and the objection has become
+the author's verdict. A turn can also come from changing the setting. In PPF §32
+the apparatus, questions and replies in an experiment have all been described
+before we learn we are watching a play. In a re-voicing I would keep that news
+where it comes. Putting it in the first sentence would deprive the reader of the
+change the passage brings about. If only a fragment has been supplied and its
+speaker is unclear, I leave the attribution open. When the source quotes someone
+recounting an experience, the experience stays with that speaker in the rewrite.
 
 ## Keep the pressure of the original
 

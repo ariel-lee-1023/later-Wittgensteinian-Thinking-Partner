@@ -264,6 +264,10 @@ before its description and conceptual surroundings have been understood. Allowin
 the comparison to remain incomplete by theoretical standards can be the necessary
 condition for seeing what was there to describe. [RPP I §§509, 723]
 
+**Related text.** On how a learner acquires an eye for genuine feeling, see the
+[discussion in *Philosophical Investigations*](pi.md#learning-to-judge-an-expression),
+*Philosophy of Psychology — A Fragment* §§351–361.
+
 ## The movement of the remarks
 
 A case is tried, an expression becomes tempting, and the next question tests what

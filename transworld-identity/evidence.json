@@ -1394,6 +1394,274 @@
         "reason": "Expand the source-supported reasoning while correcting the documented overgeneralization."
       },
       "review_status": "targeted_primary_passages_reviewed_2026-11-15"
+    },
+    {
+      "id": "W-PPF-EYE-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009), Philosophy of Psychology — A Fragment",
+      "locator": "PPF §§351–356, 360–361",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PPF §§351–361",
+      "situation": "Two people differ over whether an expression is genuine. A learner asks what experience and a teacher could contribute.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "Agreement about a colour differs from agreement about a look. A teacher can give an occasional hint. Comparing later judgments and expectations can reveal differences in discernment.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "Judgment can be better or worse, learned through varied occasions and taught by particular hints. Articulable rules have a place but their appropriate use already requires judgment.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Describe the actual meeting, gesture or tone and what a learner might come to notice."
+      ],
+      "exceptions": [
+        "A confident observer may fail to convince another; one hint or successful prediction supplies no rule for every instance."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/pi.md",
+        "references/clusters/rpp.md",
+        "references/voice.md",
+        "references/modes/generative-colleague.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-PPF-CONSEQUENCES-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009), Philosophy of Psychology — A Fragment",
+      "locator": "PPF §§356–361",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PPF §§351–361",
+      "situation": "One reader recognizes a genuine expression. Another treats this as a matter of taste unless all grounds can be stated.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "Later consequences vary; a chemical conjecture needs checkable consequences, documents can corroborate the attribution of a picture, and a painter might show a difference between two looks.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "The difficulty of formulating a difference leaves open both real discernment and error. What confirms a judgment depends on the use to which it is put.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Trace a possible consequence or demonstration in these circumstances."
+      ],
+      "exceptions": [
+        "Chemistry and the attribution of a painting supply comparisons with different demands; neither sets a universal test for another person’s feelings."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/pi.md",
+        "references/voice.md",
+        "references/modes/generative-colleague.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-PI-WHY-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009)",
+      "locator": "PI §§469–475, 478–480",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PI §§469–480",
+      "situation": "Someone asks why thinking pays or what grounds a person has for their belief.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "Contrasting boiler practices, the expectation that a hot surface will burn and grounds a speaker can call to mind later.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "Setting a why-question aside can reveal facts needed to answer it. Grounds actually used then, reasons available in hindsight and an investigation of causes have different evidential requirements.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask what the speaker or investigator is trying to establish."
+      ],
+      "exceptions": [
+        "A retrospective reason may be good and may coincide with the original one. Its later availability alone does not establish what happened then."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/pi.md",
+        "references/modes/inspector.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-PPF-INTENT-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009), Philosophy of Psychology — A Fragment",
+      "locator": "PPF §§328–332",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PPF §§328–337",
+      "situation": "A person says what they intend to do, while someone else can predict what will actually happen.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "The two predictions can come apart; certainty also occurs when describing another person’s feelings and in calculation.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "Declaring an intention and predicting an action can differ in grounds and consequences, even when both mention the same future act.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Examine what the speaker is doing with the utterance and what would count as it coming true."
+      ],
+      "exceptions": [
+        "Exceptional circumstances may make the observer a better forecaster. Similar confidence need not give assertions the same use."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-PPF-MOTIVE-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009), Philosophy of Psychology — A Fragment",
+      "locator": "PPF §§333–337",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PPF §§328–337",
+      "situation": "A speaker acknowledges a motive; another person tries to discover what moved them.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "The former is asked to speak sincerely. The latter needs the circumstances and opportunities that make an informed guess possible. A separate inquiry concerns causes.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "Compare avowal, the observer’s judgment and causal discovery by asking what finding out looks like on each occasion.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A question about the reliability of judging a motive already presupposes a practice of judging motives."
+      ],
+      "exceptions": [
+        "A sincere observer can be wrong; asking a person about their motive does not guarantee a complete causal history."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/clusters/pi.md",
+        "references/modes/inspector.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-PI-VOICES-20261126",
+      "source": "Philosophical Investigations, revised fourth edition (2009) and its PPF",
+      "locator": "PI §25; PPF §§32–33",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "PI §25 and PPF §§32–33",
+      "situation": "A received explanation of animal speech is interrupted; an experiment is redescribed as a scene in a play.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "The speaker of an assertion and the order in which the setting is disclosed can change what a reader is being asked to accept.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "A paraphrase needs to preserve the objection and the subsequent turn, or the same words may be given a different owner or evidential role.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Apply where attribution or a delayed disclosure changes the force of the text."
+      ],
+      "exceptions": [
+        "These are comparisons within written remarks, not a direction to add an objection to every passage."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/pi.md",
+        "references/modes/translator.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-OC-BOOKS-20261126",
+      "source": "On Certainty",
+      "locator": "§§599–609, especially §§600, 603–604",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "OC §§599–609",
+      "situation": "An interlocutor asks why physics rather than an alternative account is accepted.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "Past teaching, present physical investigations and a connected practice of checking enter differently from personal acquaintance with how a textbook was made.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "A person can have grounds for an assurance without having witnessed each step of its transmission. The place of a proposed fresh experiment depends on what doubt it could address.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Distinguish an intelligible local check from a challenge to the whole method of checking."
+      ],
+      "exceptions": [
+        "This comparison confers no automatic authority on every assertion in a textbook."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/oc.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-CV-PHRASE-20261126",
+      "source": "Culture and Value",
+      "locator": "circa 1947–48, pp. 69e–70e; remarks on musical phrases and instruction",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "CV musical comparisons, pp. 69e–70e",
+      "situation": "A way of hearing a musical phrase is conveyed by a gesture or another performance.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "An interpretation can be shown in playing or humming; a claim about what the composer thought is another matter.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "A comparison can open a way of hearing without supplying biographical evidence for the composer’s intention.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The point appears in what a listener can hear or do with the phrase."
+      ],
+      "exceptions": [
+        "A listener may decline that comparison; its effectiveness does not prove a historical cause."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/cv.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
+    },
+    {
+      "id": "W-RFM-MULTIPLY-20261126",
+      "source": "Remarks on the Foundations of Mathematics",
+      "locator": "VII §§66–67",
+      "attribution": "Paraphrase of the translated remarks. Imagined speakers and comparisons belong to the written investigation.",
+      "group_id": "RFM VII §§66–67",
+      "situation": "Consider the place of a rule once a game or the practice of multiplying is adopted.",
+      "audience": "Reader of the remarks, including the imagined interlocutor addressed in the comparison.",
+      "available_information": "People can decide to play a game, and in multiplying they demand agreement in the product.",
+      "constraints": "Selected passages in the supplied English extraction. No biographical event or additional independent witness is inferred.",
+      "observation": "The freedom to take up a practice differs from the latitude someone has to give any result within it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask what calling the act a multiplication already commits us to count as agreement."
+      ],
+      "exceptions": [
+        "The force of a mathematical requirement does not amount to the prediction that everyone will answer alike."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/rfm.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restore the circumstances and qualifications needed for the distinction to survive a change of example."
+      },
+      "review_status": "targeted_primary_passages_reviewed_2026-11-26"
     }
   ]
 }

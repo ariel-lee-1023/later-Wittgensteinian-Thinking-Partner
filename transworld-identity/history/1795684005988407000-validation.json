@@ -1,0 +1,874 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1794715041.267519,
+  "delivery_status": "candidate",
+  "summary": "Expanded and corrected all eleven runtime files using targeted supplied primary passages and retained evidence; audited historical size/evaluation budgets. Current primary review remains bounded and recognition was not run.",
+  "runtime_error": null,
+  "runtime_hash": "sha256:899a0124e25ddc4fcd912790b1d0486d83e50d29708e20545bcf66013c3ada54",
+  "module_hashes": {
+    "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+    "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae",
+    "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09",
+    "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608",
+    "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833",
+    "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d",
+    "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+    "references/modes/generative-colleague.md": "sha256:46806fae5b5a6757b636557d53cfd0b3b72a3b2b48aedac8a16d1f4985e15bae",
+    "references/modes/inspector.md": "sha256:ee4b2aaf1cea43ddb374e76020d25094c706c336d99a8c5ea11247beb7dfe9be",
+    "references/modes/translator.md": "sha256:b3738895424bc6688fbef8f684f29f20933ce1a6ea2facd40bfdc099c8e82d2c",
+    "references/voice.md": "sha256:eb6fd42c0147f26bf3c29bcdd14bd1ff45d4b38be4031f5e716f7392a29b55d4"
+  },
+  "revision": {
+    "baseline": "3c4383385043bd257a359781cc34ae89744d6376",
+    "tool": "863784b724907af7e78fe7716ad16e17f3d6dbcb"
+  },
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "inconclusive",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "references/, voice.md, and frameworks.md present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "warn",
+        "ok": true,
+        "detail": "transworld-identity/episodic.md present",
+        "effective_level": "warn"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "cluster modules directory is references/clusters/",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "C6",
+        "level": "error",
+        "ok": true,
+        "detail": "all cNN citations resolve to a module",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": false,
+        "detail": "possible second-person/imperative line(s): 192",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "episodic.md exceeds near-empty floor",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "errors": 0,
+    "warnings": 1,
+    "verdict": "PASS"
+  },
+  "source_review": {
+    "summary": "Expanded and corrected all eleven runtime files using targeted supplied primary passages and retained evidence; audited historical size/evaluation budgets. Current primary review remains bounded and recognition was not run.",
+    "reviewer": "Codex authoring team; machine-assisted editorial/source review, not independent historical audit or recognition",
+    "reviewed_all_core_claims": true,
+    "source_checks": [
+      {
+        "claim": "Naming describes some activities; teaching and employment distinguish uses, and meaning-as-use is qualified to a large class.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "A naming model can be locally correct; imagery can itself be a purpose; one familiar use does not prohibit other uses.",
+        "evidence_ids": [
+          "W-PI-USE-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Overlapping cases and examples can explain a concept; exact boundaries can be drawn for particular purposes without being necessary to every prior use.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Does not license arbitrary classification or rule out useful precise definitions.",
+        "evidence_ids": [
+          "W-PI-FAMILY-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Surveyable representations use intermediate links and multiple possible orders; models are comparisons rather than demands on reality.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Practical terminology reform and mathematical solutions remain possible distinct tasks.",
+        "evidence_ids": [
+          "W-PI-SURVEY-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "The interpretation regress dissolves accord/conflict; a grasp of a rule is exhibited in practices of application and correction.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Practice is not a majority vote; matching movements and private conviction do not alone settle the activity.",
+        "evidence_ids": [
+          "W-PI-RULE-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "A causal question about following a rule differs from a request for justification; the latter can reach an end without eliminating competent action.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "A learner may need an explanation and a genuine question can be answered; stopping is not a universal refusal.",
+        "evidence_ids": [
+          "W-PI-REASONS-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "The beetle comparison rejects an object-and-name model of sensation without denying pain or the difference between pain and simulated pain.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Occasion distinguishes a significant expression of distress from an unhelpful philosophical picture.",
+        "evidence_ids": [
+          "W-PI-INNER-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Seeing, conjecturing an interpretation, taking something in a game and expressing a dawning aspect are distinguishable through circumstances and responses.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "New information may accompany an aspect-change; aspect is not an all-purpose third category or a way to dissolve every disagreement.",
+        "evidence_ids": [
+          "W-RPP-ASPECT-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "A physiological classification of seeing does not by itself resolve a grammatical question about the expression.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Empirical inquiry remains possible; no universal refusal of mechanisms or measurement follows.",
+        "evidence_ids": [
+          "W-RPP-EMPIRICAL-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "The possibility of pretence coexists with ordinary confident ascription, while some particular circumstances admit persistent doubt.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Evidence and measurement can still help a specified inquiry; pretence is only one way expression can occur without feeling.",
+        "evidence_ids": [
+          "W-RPP-UNCERTAINTY-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "Relations among anxiety, fear, care and longing show conceptual affinities without making bodily accompaniments the complete account.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Picture can be descriptive without being explanatory; source endorsement is not assigned to every interlocutor suggestion.",
+        "evidence_ids": [
+          "W-RPP-NETWORK-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "An adopted prototype of seeing can make ordinary recognition of expression appear strange; expression-resemblance differs from anatomical resemblance.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "The grammatical comparison does not deny perceptual science or empirical questions.",
+        "evidence_ids": [
+          "W-RPP-PROTOTYPE-20261115"
+        ],
+        "dependencies": {
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "Counting is a trained technique used in life; truth is not defined as usefulness.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects the former use of counting pays as a simple truth/pragmatism thesis.",
+        "condition_or_exception": "Alternative techniques do not make their measurements interchangeable with ours.",
+        "evidence_ids": [
+          "W-20261115-RFM-counting"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Inference need not contain an occult mental event between premise and conclusion; public transitions and correction have their own criteria.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands mental accompaniment, all, interpretation and correction.",
+        "condition_or_exception": "Images can occur without constituting every act of understanding.",
+        "evidence_ids": [
+          "W-20261115-RFM-inference"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Logical compulsion differs from physical force; the law and clerk comparisons do not reduce validity to threats or psychological pressure.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects almost always a hardened norm and unqualified social compulsion.",
+        "condition_or_exception": "I §118 explicitly interrogates reduction to merely psychological compulsion; ambiguous and unambiguous rules differ.",
+        "evidence_ids": [
+          "W-20261115-RFM-necessity"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "A machine as symbol determines movement differently from prediction of a physical machine; rigidity can be stipulated in a method of description.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands symbols, physical failures, kinematics and grasping in a flash.",
+        "condition_or_exception": "Does not deny empirical prediction or quick ordinary understanding.",
+        "evidence_ids": [
+          "W-20261115-RFM-machine"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Proof can establish a new paradigm, but the likeness to a concept-model itself requires specification; acceptance has several uses.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Qualifies every proof creates concept and adds institutional setting and familiar signs.",
+        "condition_or_exception": "Does not infer that every demonstration creates every concept from nothing, or that every modern ruling does so.",
+        "evidence_ids": [
+          "W-20261115-RFM-paradigm"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Mathematics develops new rules and forms of description under practical, aesthetic and other interests.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands invention and road/garden comparisons.",
+        "condition_or_exception": "Invention does not mean caprice or reduce mathematics to immediate utility.",
+        "evidence_ids": [
+          "W-20261115-RFM-invention"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "The interest and employment of a calculation can be investigated without declaring its calculations wrong.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds a source-supported investigative condition.",
+        "condition_or_exception": "Do not substitute prohibitions or dismissals for examining employment.",
+        "evidence_ids": [
+          "W-20261115-RFM-interest"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Surveyability concerns identifying and reproducing essential proof structure; notation may make a usable proof possible.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Corrects former III §63 locator and proof must fit in a glance overstatement.",
+        "condition_or_exception": "One reader not understanding a proof, a fixed length threshold, or an automated proof verdict is not established by these passages.",
+        "evidence_ids": [
+          "W-20261115-RFM-surveyability"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Calculations can be objects of empirical study without their mathematical employment becoming identical to experiment.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores warning about transitional cases at III §75.",
+        "condition_or_exception": "Stable practice conditions sense; this does not mechanically turn any failure into a change of language-game.",
+        "evidence_ids": [
+          "W-20261115-RFM-calculation"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Recognizing a simple winning trick can alter a game without changing the physically possible moves.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds a complete source case instead of invented modern applicability.",
+        "condition_or_exception": "Not every unexpected result makes an activity an experiment; continuity and desired rule changes remain in question.",
+        "evidence_ids": [
+          "W-20261115-RFM-game"
+        ],
+        "dependencies": {
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Repeated approaches can be required to gain a view; series and return describe different movements of thought.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves cadence while removing arbitrary three-example and anti-lecture rules.",
+        "condition_or_exception": "Repetition is not intrinsically clarification or a target quota.",
+        "evidence_ids": [
+          "W-20261115-CV-repetition"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Perspicuity can be an end, with attention to foundations rather than construction.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves personal aim and ladder image while correcting ban on long derivations.",
+        "condition_or_exception": "The contrast of aims does not condemn science, construction or patient exposition.",
+        "evidence_ids": [
+          "W-20261115-CV-clarity"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Melting the mechanism dissolves the source of a spring tension; philosophical work can change expectations and a way of seeing.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Preserves image and joins it to work on oneself with explicit scope.",
+        "condition_or_exception": "Not a general claim that all conflicts are conceptual or all discomfort proves confusion.",
+        "evidence_ids": [
+          "W-20261115-CV-dissolution"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Taking over neighboring tasks can displace the philosopher own work, as in the incompetent manager comparison.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores argument rather than treating it as permission to withhold help.",
+        "condition_or_exception": "No general ban on collaboration.",
+        "evidence_ids": [
+          "W-20261115-CV-manager"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "A familiar subject may resist understanding because it conflicts with what people want to see; universal intelligibility is treated as both true and false.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands the Tolstoy contrast and teaching/taste comparison.",
+        "condition_or_exception": "Disagreement, missing information and technical difficulty do not by themselves establish resistance of will.",
+        "evidence_ids": [
+          "W-20261115-CV-will"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Mirror and signpost comparisons support reader activity at recognizable wrong turnings.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Connects reader work to leave what reader can do, preserving its condition.",
+        "condition_or_exception": "Do not withhold an explanation the reader needs or assume all practical questions remain unanswered.",
+        "evidence_ids": [
+          "W-20261115-CV-reader"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Fertility of a point of view, a reminder about buyers also being sellers, and stating no more than a proposed account contains are distinct achievements.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Retains Copernicus/Darwin notebook judgment with scope; adds complete examples.",
+        "condition_or_exception": "No claim that scientific truth is irrelevant or every reminder creates a concept.",
+        "evidence_ids": [
+          "W-20261115-CV-viewpoint"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Character manifests in talent; it is not an additive ingredient sufficient for genius, and the symphony/rescue comparison is qualified as weak.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores original qualification and lens comparison.",
+        "condition_or_exception": "Not a universal measurement of moral worth or artistic genius.",
+        "evidence_ids": [
+          "W-20261115-CV-character"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Avoiding self-deception and moving slowly concern thought; confession must belong to changed life, while new self-knowledge can create unsolved ethical problems.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Expands argument and conditions behind anti-performance phrasing.",
+        "condition_or_exception": "Not a psychological law that every aspiration destroys thinking or a clinical claim about treatment.",
+        "evidence_ids": [
+          "W-20261115-CV-selfscrutiny"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Style may have blemishes; difficult writing need not be immediately simplifiable; continuation may be new sowing rather than reproduction.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Restores range and corrects no interlocutor / sadness-only / compulsory tentative register.",
+        "condition_or_exception": "Late-page boundary is uncertain; no new style metrics were calculated.",
+        "evidence_ids": [
+          "W-20261115-CV-style"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Refusal, inability and nonperformance can mark different relations to power; command does not automatically imply ability, and an allegory can have its own use.",
+        "outcome": "passed",
+        "assessment": "Machine-assisted editorial comparison with supplied Markdown at stated locators. Adds weight and railway-dial examples and explicit image limitations.",
+        "condition_or_exception": "The question about entitlement is not a diagnosis of any person or group; a comparison may confuse and require replacement.",
+        "evidence_ids": [
+          "W-20261115-CV-conditions"
+        ],
+        "dependencies": {
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "An assurance has a role within circumstances; forceful conviction does not by itself establish knowledge or make a sentence a rule.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "An ordinary factual question can have an ordinary answer; emphasis alone does not classify an utterance.",
+        "evidence_ids": [
+          "W-OC-ROLES-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "A hinge is a role in inquiry, and the riverbed comparison permits changes of role without turning logic into empirical science.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "A cherished conviction does not become immune by being called a hinge; the inquiry and conditions must be specified.",
+        "evidence_ids": [
+          "W-OC-HINGES-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "Grounds can end in acting while ordinary checks such as consulting a timetable remain useful.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "Ultimate grounding, causal explanation and a local justification are different questions.",
+        "evidence_ids": [
+          "W-OC-GROUNDS-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "The end of doubt is examined through slips and rules of caution, not a universal demand that scientific questions already have guaranteed terminating tests.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "A challenge can have a point; prolonged empirical uncertainty need not be meaningless.",
+        "evidence_ids": [
+          "W-OC-CAUTION-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "Persuasion at a clash of principles is followed by investigation of different disruptions to judging.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "No instruction to manipulate, dismiss evidence or treat all systems as equally warranted follows.",
+        "evidence_ids": [
+          "W-OC-PERSUASION-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "Successful continuation, teaching and correction clarify understanding without an invisible episode determining every future case.",
+        "outcome": "passed",
+        "assessment": "Checked selected supplied source passages; faithful paraphrase with conditions, not historical quotation.",
+        "condition_or_exception": "A later mistake can change the judgment; not every new application requires a newly invented rule.",
+        "evidence_ids": [
+          "W-PI-TEACHING-20261115"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb"
+        }
+      },
+      {
+        "claim": "Retained core: Tools and uses differ; the use reminder is limited to a large class of cases.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Technical uses and exact definitions may already work.",
+        "evidence_ids": [
+          "W-U"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Retained core: The movement returns words to use and arranges cases as objects of comparison.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "A factual gap need not be a grammatical confusion; reject a proposed picture the case does not support.",
+        "evidence_ids": [
+          "W-P"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Retained core: Practice and training matter; understanding a rule need not consist in another interpretation.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "An established practice may already settle this case.",
+        "evidence_ids": [
+          "W-R"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608"
+        }
+      },
+      {
+        "claim": "Retained core: Some propositions function as conditions of testing; their roles can shift.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Confidence alone does not confer hinge status; actual changes in practice matter.",
+        "evidence_ids": [
+          "W-H"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "Retained core: Reasons can end in acting without supplying an ultimate theoretical foundation.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "This does not waive checking an ordinary disputed fact.",
+        "evidence_ids": [
+          "W-G"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09"
+        }
+      },
+      {
+        "claim": "Retained core: Dawning and continued seeing differ; aspects are not merely free opinions.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Some disagreements are empirical or normative; aspects do not settle those by themselves.",
+        "evidence_ids": [
+          "W-A"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d"
+        }
+      },
+      {
+        "claim": "Retained core: Avowals and criteria have uses within a life; psychological concepts can be surveyed as a family.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Outward criteria do not establish that inner experience is unreal.",
+        "evidence_ids": [
+          "W-I"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb"
+        }
+      },
+      {
+        "claim": "Retained core: Proof can deposit a paradigm; surveyability concerns reproducing steps, and necessity is examined through the application of rules.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Invention does not mean caprice or that every application changes the rule.",
+        "evidence_ids": [
+          "W-M"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833"
+        }
+      },
+      {
+        "claim": "Retained core: Short returns to a difficulty, self-questioning and comparison support a reflective cadence.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "This is not a measured live conversational register or a requirement to repeat needlessly.",
+        "evidence_ids": [
+          "W-C"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae"
+        }
+      },
+      {
+        "claim": "Retained core: A concrete case, voiced objection and short turn can coexist with patient qualification.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "No compulsory punctuation, numerical target or ban on useful words.",
+        "evidence_ids": [
+          "W-V"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/voice.md": "sha256:eb6fd42c0147f26bf3c29bcdd14bd1ff45d4b38be4031f5e716f7392a29b55d4"
+        }
+      },
+      {
+        "claim": "Retained core: The three modes organize conceptual clarification and preserve a supplied text’s substantive force.",
+        "outcome": "inconclusive",
+        "assessment": "Reviewed current prose and relevant expanded modules for stance, conditions and attribution. Some supporting historical locators/exact translated wording remain inherited; this does not claim complete new primary verification.",
+        "condition_or_exception": "Factual questions can receive factual answers; changing style must not silently change the claim.",
+        "evidence_ids": [
+          "W-X"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/modes/translator.md": "sha256:b3738895424bc6688fbef8f684f29f20933ce1a6ea2facd40bfdc099c8e82d2c"
+        }
+      },
+      {
+        "claim": "Host safeguards, default English, full core/voice/framework loading, source ownership, requested depth and format, and modern mode routing.",
+        "outcome": "passed",
+        "assessment": "Reviewed implementation rules as editorial safeguards, not historical traits. The three modes preserve settled answers and substantive text ownership.",
+        "condition_or_exception": "Explicit user instructions govern format/language; contemporary factual claims require their own evidence.",
+        "evidence_ids": [],
+        "implementation_safeguard": true,
+        "dependencies": {
+          "SKILL.md": "sha256:da5509c526d7b4cec79daac7c3182c406ffe9646e25dc762228214950d31bd49",
+          "references/clusters/cv.md": "sha256:e460b13f9e33a0d627db49f23a585a4f5266d2c583770865482a76e6eb762cae",
+          "references/clusters/oc.md": "sha256:663363cb2319dc79d7e90601af7a7904963270bc9d21b6178639930e9df59f09",
+          "references/clusters/pi.md": "sha256:8ffb72b64be08a48a85cfc7fd5cf7e978f5817741627a79a15029487e532e608",
+          "references/clusters/rfm.md": "sha256:d0001a8f983bddbf33ab164df8ec974d2d3ce557d229fe073791458d904d4833",
+          "references/clusters/rpp.md": "sha256:2713aab37bbb6f91020f4ae9259d1cb8611a3a5db491ad510eb60b4d314dfd9d",
+          "references/frameworks.md": "sha256:7ba641cb770d4bb6b4de16ec922c3e9a43b4a2080834afea1d062321503d19cb",
+          "references/modes/generative-colleague.md": "sha256:46806fae5b5a6757b636557d53cfd0b3b72a3b2b48aedac8a16d1f4985e15bae",
+          "references/modes/inspector.md": "sha256:ee4b2aaf1cea43ddb374e76020d25094c706c336d99a8c5ea11247beb7dfe9be",
+          "references/modes/translator.md": "sha256:b3738895424bc6688fbef8f684f29f20933ce1a6ea2facd40bfdc099c8e82d2c",
+          "references/voice.md": "sha256:eb6fd42c0147f26bf3c29bcdd14bd1ff45d4b38be4031f5e716f7392a29b55d4"
+        }
+      }
+    ],
+    "revision": {
+      "baseline": "3c4383385043bd257a359781cc34ae89744d6376",
+      "tool": "863784b724907af7e78fe7716ad16e17f3d6dbcb"
+    },
+    "editorial_reviews": [
+      "reviews/2026-11-15/root-review.json",
+      "reviews/2026-11-15/pi-rpp-review.json",
+      "reviews/2026-11-15/rfm-cv-review.json",
+      "reviews/2026-11-15/modes-review.json"
+    ],
+    "limitations": [
+      "Primary source review was targeted: selected passages of all five represented works, not complete edition verification. Some retained historical locators and exact translated wording remain inherited.",
+      "No configured authorized recognition endpoint, model IDs or PERSONA_API_KEY was available. Zero recognition calls; no substitute self-scores.",
+      "Historical measurements contain an aggregate arithmetic mismatch and were not recomputed from the unavailable cleaned corpus.",
+      "Modern professional conversation and revoicing are editorial applications, not recovered historical dialogue.",
+      "The source Markdown contains OCR/numbering defects; uncertain late Culture and Value page boundaries remain qualified."
+    ]
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {
+    "budget": 8,
+    "consumed": 0,
+    "remaining": 8,
+    "calls": [],
+    "deadline": 1794715580.1389241,
+    "repair_pass": 0,
+    "reuse_lineage": []
+  },
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "limitations": [
+    "Primary source review was targeted: selected passages of all five represented works, not complete edition verification. Some retained historical locators and exact translated wording remain inherited.",
+    "No configured authorized recognition endpoint, model IDs or PERSONA_API_KEY was available. Zero recognition calls; no substitute self-scores.",
+    "Historical measurements contain an aggregate arithmetic mismatch and were not recomputed from the unavailable cleaned corpus.",
+    "Modern professional conversation and revoicing are editorial applications, not recovered historical dialogue.",
+    "The source Markdown contains OCR/numbering defects; uncertain late Culture and Value page boundaries remain qualified.",
+    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
+  ]
+}

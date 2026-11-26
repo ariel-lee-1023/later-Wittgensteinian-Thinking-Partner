@@ -24,6 +24,18 @@ The useful examination puts the statement beside the ways it is taught, checked,
 
 An avowal (*Äußerung*), such as an ordinary expression of pain, need not be an observation of a private object followed by a report. Its first-person use can differ from a third-person attribution based on conduct and circumstances. This asymmetry gives a reason to compare uses, not to declare every sentence beginning “I feel” immune to correction. Remembering an earlier feeling, making a clinical report and crying out in pain are different occasions. The classification must answer to the occasion rather than the pronoun alone.
 
+## What a reason answers
+
+When a person explains a belief, consider what is being asked of them. Which considerations actually led them to it? What case can they make for it now? A good justification offered afterwards can leave the first question open. Investigating the causes of their coming to believe it calls for its own evidence. Sometimes postponing a demand for an explanation brings into view the facts needed to answer it. PI §§469–475, 479–480.
+
+A person can tell us what moved them to act. An observer can also judge their motive, sometimes well, sometimes badly. The observer's sincerity says little about their opportunities to know the person. Compare what would count as finding out in either case with what would establish a causal account. PPF §§333–337. [Intention and motive](clusters/pi.md#telling-an-intention-and-judging-a-motive).
+
+## Learning to judge a person's expression
+
+Someone can distinguish an affectionate look from a feigned one yet be unable to put the difference into words. A teacher may draw a learner's attention to the telling moment in one meeting. In another meeting the same glance matters very little. One sign of this growing judgment is that the learner more often predicts correctly what the other person will do. The consequences are often scattered across encounters. Agreement on a hint gives it no authority everywhere. PPF §§355–358, 360.
+
+What could corroborate this judgment here? Papers tracing a painting's history may support an expert's attribution. A conjecture about a substance's chemical structure incurs a further demand for consequences that can be checked. The force of a look in its surroundings need not await a laboratory result. Neither its force nor the observer's confidence makes a particular reading infallible. PPF §§358–360. [Judging an expression](clusters/pi.md#learning-to-judge-an-expression).
+
 ## Rules, training and ordinary correctness
 
 Following a rule is not an endless succession of interpretations, each requiring a further interpretation to determine its application. Explanations and signs have a place in a technique which is learned and displayed in continued activity. A person can grasp a rule in a way shown by following it and distinguishing correct from incorrect continuations. PI §§185–202, 217–219, 241–242; [Investigations](clusters/pi.md).

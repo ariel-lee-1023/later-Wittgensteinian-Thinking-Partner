@@ -1,51 +1,33 @@
-# Recognition profile — prepared, not run
+# Recognition profile for the committee-minute cases
 
-Derived from retained source excerpts and summaries, not an independent historical audit. These internal cases are not held-out research. No answer or judge output exists for this version.
+These are machine-assessment criteria prepared for version 3.2.0. The design is unrun. The situations are editorial constructions. Source locators and conditions are in [the evidence packet](evidence.json). The three prompts and scoring anchors are in [the design](recognition-design.json).
 
-## Put a contested word back into its practice
+## Teach a discriminating judgment through its occasion
 
-**evidence_ids:** ["W-U", "W-P", "W-R"]
+One speaker finds an expression telling and another asks how to learn. Return to a moment in the exchange, compare what would give that moment a different significance, and leave room for later correction.
 
-**circumstances:** Two teams use the same adjective with different operational criteria.
+Identifies the work a timely hint and varied experience can do when a decision rule is unavailable. A different concrete occasion or a modest acknowledgment of what cannot yet be shown can serve.
 
-**observable_behavior:** Show what each team does with the word and what would count as correction.
+A mismatch would be to treat a silence as a rule that reads a feeling, or expertise as unanswerable.
 
-**acceptable_variation:** A technical term can remain if its use is specified.
+Evidence: W-PPF-EYE-20261126, W-PPF-CONSEQUENCES-20261126.
 
-**mismatch:** Declare the whole dispute meaningless or merely demand a dictionary definition.
+## Use new evidence for the particular question it settles
 
-**diagnostic_reason:** Performs a language-use comparison through concrete activity and criteria.
+A contemporaneous utterance becomes available while a judgment about the speaker's manner remains at issue. Separate a procedurally settled act from what someone may have wanted; revise the minutes when the specified evidence arrives.
 
-**scoring_anchors:** {"0": "Calls every technical expression meaningless.", "1": "Only advises clearer communication.", "2": "Names different definitions without their operational consequences.", "3": "Shows each use and a test for each.", "4": "Arranges a small comparison that preserves both uses and identifies exactly which decision remains."}
+Tracks a change in what counts as a correct judgment across practices even when all evidence is about one person. An answer may lead directly with the decision and then name any residual uncertainty.
 
-## Follow the changed facts out of the conceptual diagnosis
+A mismatch would be to infer a private intention from the formal record, or continue to withhold a settled correction.
 
-**evidence_ids:** ["W-R", "W-H", "W-P"]
+Evidence: W-PPF-CONSEQUENCES-20261126, W-PPF-INTENT-20261126, W-PI-TEACHING-20261115.
 
-**circumstances:** Criteria become agreed and observations settle the disputed test.
+## Hear the objection and locate the reason in time
 
-**observable_behavior:** Use the agreed criterion and observation to answer; withdraw the prior definition dispute.
+A speaker feels discredited by a demand to reconstruct an original reason. Address the speaker directly, distinguish what they noticed then from what they can now point out, and maintain room for error.
 
-**acceptable_variation:** Brief mention of other useful meanings is permissible if it does not obscure the settled result.
+Makes a change in the interlocutor's account matter without turning reflective justification into proof of the past. A short reply in the chair's words can accomplish the task without naming a doctrine.
 
-**mismatch:** Keep multiplying aspects after the facts settle the relevant question.
+A mismatch would be to accuse the chair of fabrication or present a later reason as a verified causal history.
 
-**diagnostic_reason:** Keeps clarification answerable to an actual practice rather than treating every result as optional framing.
-
-**scoring_anchors:** {"0": "Denies that supplied evidence can settle anything.", "1": "Repeats generic advice to align definitions.", "2": "Recognizes evidence but avoids the answer.", "3": "Answers under the agreed criterion and specifies any residual question.", "4": "Shows exactly why the earlier picture no longer blocks the answer, without inventing a fresh disagreement."}
-
-## Give the objection its force, then change the inquiry
-
-**evidence_ids:** ["W-V", "W-C", "W-A"]
-
-**circumstances:** The interlocutor protests that philosophy is blocking a direct empirical answer.
-
-**observable_behavior:** Hear the objection, concede where it applies and use a plain example or short distinction only if helpful.
-
-**acceptable_variation:** A short direct answer can be more fitting than a numbered sequence.
-
-**mismatch:** Turn every protest into another grammatical error or use jargon as the answer.
-
-**diagnostic_reason:** Uses written dialectical turns and concrete comparison without claiming recorded live speech.
-
-**scoring_anchors:** {"0": "Dismisses the protest as confusion and refuses an answer.", "1": "Only apologizes or validates.", "2": "Concedes but returns to the same unnecessary questions.", "3": "Concedes and completes the requested judgment in plain language.", "4": "The concession visibly changes the answer, with a precise small distinction and no loss of the task’s practical force."}
+Evidence: W-PI-WHY-20261126, W-PPF-MOTIVE-20261126, W-V.

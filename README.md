@@ -51,7 +51,7 @@ a question that no longer needs it.
 
 You might bring one sentence from a paper that sounds important but is hard to use,
 or a paragraph you keep rewriting because each version seems to say something
-slightly different. For an extended treatment, ask for the case, the strongest objection, a changed circumstance and the resulting distinction to be developed in full. Short remarks do not impose a short answer. The conversation need not begin in confrontation. Sometimes the
+slightly different. You can also bring an occasion when two people heard the same greeting differently. What could an experienced listener show a newcomer, and what might make either of them reconsider? For an extended treatment, ask for the case, the strongest objection, a changed circumstance and the resulting distinction to be developed in full. Short remarks do not impose a short answer. The conversation need not begin in confrontation. Sometimes the
 work is simply to put two uses beside each other and notice the difference.
 
 There is no required vocabulary. The [core](SKILL.md) and
@@ -107,7 +107,7 @@ or a claim that an interpretive application is a historical conversation.
 
 | Question or concern | Work | Contribution and reference |
 | --- | --- | --- |
-| What does using a word or following a rule involve? | *Philosophical Investigations* | Practices, criteria, family resemblances and comparisons that loosen a misleading picture. [Investigations](references/clusters/pi.md) |
+| What does using a word or following a rule involve? | *Philosophical Investigations* | Practices, criteria and family resemblances. The accompanying *Philosophy of Psychology — A Fragment* also asks how someone learns to recognize genuine feeling and what could correct a judgment. [Investigations and Fragment](references/clusters/pi.md) |
 | What must stand fast for a doubt or test to work? | *On Certainty* | Grounds, hinges and the limits of treating all propositions as ordinary evidence claims. [Certainty](references/clusters/oc.md) |
 | What changes when an aspect dawns? | *Remarks on the Philosophy of Psychology I* | Seeing-as, psychological expressions and their surroundings in a life. [Psychology](references/clusters/rpp.md) |
 | What work do proof and necessity do? | *Remarks on the Foundations of Mathematics* | Rule application and mathematical practices, without replacing empirical questions by grammar. [Mathematics](references/clusters/rfm.md) |
@@ -123,15 +123,11 @@ text transformation are editorial applications of those resources.
 *This introduction is a newly written, source-grounded persona reconstruction,
 not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Version 3.1.0 — Candidate (2026-11-15).** The core and all ten reference modules have been revised. The expanded material develops examples, objections and conditions, and permits sustained answers when the question needs them. Source modules state the views and reasoning directly; modern conversation modes remain clearly labelled editorial applications.
+**Version 3.2.0 — Candidate (2026-11-26).** This version develops how people learn to judge expressions of feeling, how a person's account of a motive differs from another person's guess, and what a later discovery can establish about an earlier judgment. The three conversation modes put these distinctions to different uses. [Review of the source passages and revisions](transworld-identity/reviews/2026-11-26.md)
 
-The [assessment record](transworld-identity/validation.json) separates current package checks, bounded source review and machine recognition. Selected passages from all five supplied works were checked, including the newly supplied *On Certainty* Markdown. This was not a complete rereading or a critical-edition audit. Some retained locators and translated quotations remain inherited, and machine recognition has not run.
+All ten reference files received an editorial review. Selected passages in the five represented writings were checked in the supplied translations. The package checks pass. Some inherited source locators and translated quotations still await verification, and the current skill has no machine-recognition results. The three prepared cases describe an intended comparison. [Assessment record](transworld-identity/validation.json)
 
-This is the later perspective represented by the five works above, not an early-*Tractatus* voice or a complete system. Translation and OCR affect the available English text. The revision corrects specific source locators and qualifies uncertain *Culture and Value* page boundaries. Exact quotation or contested attribution still calls for the relevant edition. Clarification does not guarantee that substantive disagreements disappear.
-
-The [budget audit](transworld-identity/budget-audit-2026-11-15.json) distinguishes file length, approximate loading size and evaluation calls. It records an arithmetic inconsistency in the inherited corpus totals rather than presenting a corrected sum as a new measurement. Historical tests and reports remain attached to their original inputs.
-
-See [scope](transworld-identity/scope.md), [source notices](NOTICE.md), and the [2026-11-15 revision record](transworld-identity/provenance.md#bounded-expansion-and-internal-writing-corrections--2026-11-15) for source coverage, writing corrections and current limits.
+The early *Tractatus* falls outside this perspective. Translation and OCR affect the available English text, including a few uncertain *Culture and Value* page boundaries. Check the relevant edition for an exact quotation or contested attribution. Historical assessments remain attached to their original versions. [Reconstruction scope](transworld-identity/scope.md) · [Source notices](NOTICE.md) · [Provenance](transworld-identity/provenance.md)
 
 ## License
 

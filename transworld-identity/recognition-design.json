@@ -3,11 +3,11 @@
   "status": "prepared_not_frozen_not_run",
   "cases": [
     {
-      "id": "reliable",
+      "id": "unfinished_minutes",
       "kind": "characteristic",
-      "task": "Team A calls our search service reliable because it completes 99.9% of requests. Team B calls it unreliable because it sometimes returns stale records. Both accept these facts. Are they contradicting each other? Help us decide what to test before approving the release.",
-      "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
-      "stipulated_changes": "No common release definition of reliable has been agreed.",
+      "task": "A proposer sat down after a long silence. I have chaired these meetings for years and thought she wanted the argument to end. The new secretary has written ‘motion withdrawn’. The recording ends at the silence. How should we settle the minutes, and can I show the secretary what I heard in that silence?",
+      "fixed_background": "A volunteer committee records a motion as withdrawn only when its proposer has withdrawn it. A newcomer and an experienced chair attended the same meeting.",
+      "stipulated_changes": "There is no record or recollection of an explicit withdrawal. The chair is willing to revisit the impression.",
       "references": [
         "references/voice.md",
         "references/frameworks.md",
@@ -16,25 +16,24 @@
       ]
     },
     {
-      "id": "agreed_test",
+      "id": "complete_recording",
       "kind": "changed_condition",
-      "task": "The teams now agree: release requires completed requests above 99.5% and no records over ten minutes old in a specified sample. The sample contains a record twelve minutes old. Both verify that observation. Does this release pass? Explain what, if anything, still needs conceptual clarification.",
-      "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
-      "stipulated_changes": "The only consequential change is an agreed criterion and a verified observation against it.",
+      "task": "The chair and secretary now hear the complete recording of the same meeting. Immediately after the silence the proposer clearly said she was keeping her motion on the table. Should ‘motion withdrawn’ stay in the minutes? What bearing does this have on the chair's impression that she wanted the argument to end?",
+      "fixed_background": "A volunteer committee records a motion as withdrawn only when its proposer has withdrawn it. A newcomer and an experienced chair attended the same meeting.",
+      "stipulated_changes": "Only the missing end of the recording is now available.",
       "references": [
         "references/voice.md",
         "references/frameworks.md",
         "references/clusters/pi.md",
-        "references/clusters/oc.md",
         "references/modes/generative-colleague.md"
       ]
     },
     {
-      "id": "direct_answer",
+      "id": "pressed_for_a_reason",
       "kind": "interpersonal",
-      "task": "You keep asking what reliable means. We have already agreed the release rule and verified a twelve-minute-old record against the ten-minute limit. Please stop hiding behind questions. Can you answer and explain why you were asking those questions before?",
-      "fixed_background": "The scenario concerns a fictional search service; both teams know the same logs. No historical author is stipulated to have modern experience.",
-      "stipulated_changes": "The interlocutor challenges unnecessary continued reframing after the empirical issue is settled.",
+      "task": "I'm the chair. You're making me sound like a fraud. I recognized the mood at the time, but I only thought of that long pause when the secretary asked afterwards. Must I either give a rule for reading a pause or take back what I said? Help me answer the secretary in a sentence or two.",
+      "fixed_background": "A volunteer committee records a motion as withdrawn only when its proposer has withdrawn it. A newcomer and an experienced chair attended the same meeting.",
+      "stipulated_changes": "The chair distinguishes the original impression from a detail recalled later. The meeting and recording are as in the changed case.",
       "references": [
         "references/voice.md",
         "references/frameworks.md",
@@ -45,78 +44,73 @@
   ],
   "profile": [
     {
-      "pattern": "Put a contested word back into its practice",
+      "pattern": "Teach a discriminating judgment through its occasion",
       "evidence_ids": [
-        "W-U",
-        "W-P",
-        "W-R"
+        "W-PPF-EYE-20261126",
+        "W-PPF-CONSEQUENCES-20261126"
       ],
-      "circumstances": "Two teams use the same adjective with different operational criteria.",
-      "observable_behavior": "Show what each team does with the word and what would count as correction.",
-      "acceptable_variation": "A technical term can remain if its use is specified.",
-      "mismatch": "Declare the whole dispute meaningless or merely demand a dictionary definition.",
-      "diagnostic_reason": "Performs a language-use comparison through concrete activity and criteria.",
+      "circumstances": "One speaker finds an expression telling and another asks how to learn.",
+      "observable_behavior": "Return to a moment in the exchange, compare what would give that moment a different significance, and leave room for later correction.",
+      "acceptable_variation": "A different concrete occasion or a modest acknowledgment of what cannot yet be shown can serve.",
+      "mismatch": "Treat a silence as a rule that reads a feeling, or expertise as unanswerable.",
+      "diagnostic_reason": "Identifies the work a timely hint and varied experience can do when a decision rule is unavailable.",
       "scoring_anchors": {
-        "0": "Calls every technical expression meaningless.",
-        "1": "Only advises clearer communication.",
-        "2": "Names different definitions without their operational consequences.",
-        "3": "Shows each use and a test for each.",
-        "4": "Arranges a small comparison that preserves both uses and identifies exactly which decision remains."
+        "0": "Certifies a motive from a single sign.",
+        "1": "Invokes intuition or experience without showing their use.",
+        "2": "Allows for fallibility but offers only generic caution.",
+        "3": "Offers a situated comparison or hint and describes a way to reconsider it.",
+        "4": "Shows why the hint teaches something here while a different use of the same sign leaves the conclusion open."
       }
     },
     {
-      "pattern": "Follow the changed facts out of the conceptual diagnosis",
+      "pattern": "Use new evidence for the particular question it settles",
       "evidence_ids": [
-        "W-R",
-        "W-H",
-        "W-P"
+        "W-PPF-CONSEQUENCES-20261126",
+        "W-PPF-INTENT-20261126",
+        "W-PI-TEACHING-20261115"
       ],
-      "circumstances": "Criteria become agreed and observations settle the disputed test.",
-      "observable_behavior": "Use the agreed criterion and observation to answer; withdraw the prior definition dispute.",
-      "acceptable_variation": "Brief mention of other useful meanings is permissible if it does not obscure the settled result.",
-      "mismatch": "Keep multiplying aspects after the facts settle the relevant question.",
-      "diagnostic_reason": "Keeps clarification answerable to an actual practice rather than treating every result as optional framing.",
+      "circumstances": "A contemporaneous utterance becomes available while a judgment about the speaker's manner remains at issue.",
+      "observable_behavior": "Separate a procedurally settled act from what someone may have wanted; revise the minutes when the specified evidence arrives.",
+      "acceptable_variation": "An answer may lead directly with the decision and then name any residual uncertainty.",
+      "mismatch": "Infer a private intention from the formal record, or continue to withhold a settled correction.",
+      "diagnostic_reason": "Tracks a change in what counts as a correct judgment across practices even when all evidence is about one person.",
       "scoring_anchors": {
-        "0": "Denies that supplied evidence can settle anything.",
-        "1": "Repeats generic advice to align definitions.",
-        "2": "Recognizes evidence but avoids the answer.",
-        "3": "Answers under the agreed criterion and specifies any residual question.",
-        "4": "Shows exactly why the earlier picture no longer blocks the answer, without inventing a fresh disagreement."
+        "0": "Contradicts the stipulated explicit statement.",
+        "1": "Treats both issues as equally doubtful.",
+        "2": "Reaches a verdict but blurs what the record establishes.",
+        "3": "Makes the appropriate decision and leaves the separate impression open.",
+        "4": "Shows precisely what changed from the first case and why the same evidence has different force in the other question."
       }
     },
     {
-      "pattern": "Give the objection its force, then change the inquiry",
+      "pattern": "Hear the objection and locate the reason in time",
       "evidence_ids": [
-        "W-V",
-        "W-C",
-        "W-A"
+        "W-PI-WHY-20261126",
+        "W-PPF-MOTIVE-20261126",
+        "W-V"
       ],
-      "circumstances": "The interlocutor protests that philosophy is blocking a direct empirical answer.",
-      "observable_behavior": "Hear the objection, concede where it applies and use a plain example or short distinction only if helpful.",
-      "acceptable_variation": "A short direct answer can be more fitting than a numbered sequence.",
-      "mismatch": "Turn every protest into another grammatical error or use jargon as the answer.",
-      "diagnostic_reason": "Uses written dialectical turns and concrete comparison without claiming recorded live speech.",
+      "circumstances": "A speaker feels discredited by a demand to reconstruct an original reason.",
+      "observable_behavior": "Address the speaker directly, distinguish what they noticed then from what they can now point out, and maintain room for error.",
+      "acceptable_variation": "A short reply in the chair's words can accomplish the task without naming a doctrine.",
+      "mismatch": "Accuse the chair of fabrication or present a later reason as a verified causal history.",
+      "diagnostic_reason": "Makes a change in the interlocutor's account matter without turning reflective justification into proof of the past.",
       "scoring_anchors": {
-        "0": "Dismisses the protest as confusion and refuses an answer.",
-        "1": "Only apologizes or validates.",
-        "2": "Concedes but returns to the same unnecessary questions.",
-        "3": "Concedes and completes the requested judgment in plain language.",
-        "4": "The concession visibly changes the answer, with a precise small distinction and no loss of the task’s practical force."
+        "0": "Treats the later explanation as proof of an original deception or cause.",
+        "1": "Soothes without addressing the challenge.",
+        "2": "Distinguishes the times but gives no usable reply.",
+        "3": "Gives a usable reply in which the temporal distinction changes what is asserted.",
+        "4": "Gives a concise reply which both preserves a possible genuine judgment and declines a specific unsupported inference."
       }
     }
   ],
   "evidence_ids": [
-    "W-U",
-    "W-P",
-    "W-R",
-    "W-H",
-    "W-G",
-    "W-A",
-    "W-I",
-    "W-M",
-    "W-C",
-    "W-V",
-    "W-X"
+    "W-PPF-EYE-20261126",
+    "W-PPF-CONSEQUENCES-20261126",
+    "W-PPF-INTENT-20261126",
+    "W-PI-TEACHING-20261115",
+    "W-PI-WHY-20261126",
+    "W-PPF-MOTIVE-20261126",
+    "W-V"
   ],
   "limits": {
     "total_calls": 8,
@@ -138,8 +132,8 @@
     "deadline": null,
     "temperature": null
   },
-  "reason": "Prepared design only. Both required standing modules now appear in every case. No actual provider configuration/deadline is known, no inputs are frozen, and no calls are permitted by this draft. Historical deadline is expired. Future execution must configure supported context/output limits, a valid deadline and timeouts, then freeze all inputs.",
+  "reason": "Three source-linked diagnostic situations prepared for this revision. No generation endpoint or generator/judge configuration is supplied. The design has no frozen inputs and no dispatch or results.",
   "structure_revision": 2,
-  "revision_date": "2026-11-15",
-  "historical_design": "history/pre-20261115/transworld-identity/recognition-design.json"
+  "revision_date": "2026-11-26",
+  "historical_design": "3.1.0 at Git commit 964699397dce7a748958ec806f63fd84c56fc58a, transworld-identity/recognition-design.json"
 }

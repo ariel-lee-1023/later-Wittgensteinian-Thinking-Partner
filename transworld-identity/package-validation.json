@@ -1,7 +1,7 @@
 {
   "structure_revision": 2,
   "layout": "discovery",
-  "strict": false,
+  "strict": true,
   "checks": [
     {
       "check": "S9",
@@ -43,7 +43,7 @@
       "level": "warn",
       "ok": true,
       "detail": "transworld-identity/episodic.md present",
-      "effective_level": "warn"
+      "effective_level": "error"
     },
     {
       "check": "S5",
@@ -57,7 +57,7 @@
       "level": "warn",
       "ok": true,
       "detail": "cluster modules directory is references/clusters/",
-      "effective_level": "warn"
+      "effective_level": "error"
     },
     {
       "check": "C1",
@@ -82,10 +82,10 @@
     },
     {
       "check": "C3",
-      "level": "warn",
+      "level": "error",
       "ok": true,
-      "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
-      "effective_level": "warn"
+      "detail": "all configured heading anchors present",
+      "effective_level": "error"
     },
     {
       "check": "C4",
@@ -125,9 +125,9 @@
     {
       "check": "L1",
       "level": "warn",
-      "ok": false,
-      "detail": "possible second-person/imperative line(s): 192",
-      "effective_level": "warn"
+      "ok": true,
+      "detail": "no second-person or bare-English-imperative lines found",
+      "effective_level": "error"
     },
     {
       "check": "L2",
@@ -152,6 +152,6 @@
     }
   ],
   "errors": 0,
-  "warnings": 1,
+  "warnings": 0,
   "verdict": "PASS"
 }

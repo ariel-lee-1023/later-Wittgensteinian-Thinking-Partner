@@ -257,6 +257,21 @@ of a supporting explanation may persist even when that explanation supports
 nothing. These possibilities prevent bedrock from becoming a conversational
 formula for declining every request for reasons. [PI §§208–217]
 
+What has calculation done for the engineer? Consider how often boilers exploded
+before and after their walls were sized by calculation, or after a second engineer
+began checking the figures. Here a practical consequence can explain why people
+go on calculating. It supports a claim about this practice. Asking at once why
+human beings think at all can hide the very facts that would answer a narrower
+question. [PI §§467–471]
+
+Someone draws back from a flame. Past burns can be given as a reason to expect
+another. Whether the person actually drew that inference before drawing back is
+a further question. Reasons one can now give for a belief may differ from those
+one used in arriving at it. Tracing what brought the belief about is yet another
+inquiry. Even what the fear is directed at and what caused the fear can come
+apart. Knowing which face frightens someone need not tell us how the fear arose.
+[PI §§472–479]
+
 ## Agreement without making truth a vote
 
 Agreement in language is not agreement in every opinion expressed in it. True and
@@ -310,6 +325,58 @@ whose occurrence could install the whole game. An inner process needs outward
 criteria, but that reminder is not a demand that every state of mind be reducible
 to a single observable sign. The conceptual connections between expression,
 occasion and activity remain the subject of investigation. [PI §§205, 337, 580]
+
+## Telling an intention and judging a motive
+
+Someone says they are going home at five. Another person may know they will be
+staying late. What happens at five can settle whose prediction was right while
+leaving the earlier intention perfectly intelligible. There are also occasions
+when the speaker can say what they will do and no observer could foresee it.
+An observer who forecasts the very action the speaker announces has different
+grounds. The two remarks can therefore support different conclusions.
+[PPF §§328–329]
+
+A person can admit what moved them to act. Their sincerity matters to the hearer
+of that admission. Someone trying to guess the motive could be entirely sincere
+and still make a poor guess. How could the guess be corrected? What would lead
+someone investigating a cause to change their account? Asking how each is found
+brings out a difference that the same question, *Why did you do it?*, can hide.
+Assessing the reliability of a way of judging motives already presupposes some
+acquaintance with giving and judging them. [PPF §§333–337]
+
+## Learning to judge an expression
+
+One observer is sure a man is suffering. Another suspects pretence. They may
+both have looked carefully, and the first may have nothing that will convince
+the second. Someone can be as sure of the suffering as of a sum. Recalculating
+the sum may settle an error. Another look can leave the observers divided.
+Agreement about the genuineness of a look is far less general than agreement
+about colours among people with ordinary colour vision. [PPF §§330–332, 351–354]
+
+Some people acquire better judgment of others through experience. A teacher can
+occasionally draw a learner's attention to something they missed. The rules do
+not form a system, and applying them takes experience. The predictions of a good
+judge of people tend to fare better. An exact account must preserve what is
+indefinite here. Treating these judgments like calculations would lose the part
+played by a well-timed hint. Treating them as mere taste would lose the
+difference between a good judge and a poor one.
+[PPF §§355–356]
+
+Suppose two people come to agree that a declaration of love rings true. What
+follows from that recognition? Across varied encounters they may discover which
+judgments bear fruit. The consequences are often scattered, and the connection
+visible only in particular cases. A glance, a gesture or a change of tone can
+carry conviction even when the observer cannot say exactly where the difference
+lies. A painter might be able to show the tender look beside its imitation.
+[PPF §§357–358, 360–361]
+
+What work can such *imponderable evidence* do here? An eye for a painting may
+lead to an attribution that documents later confirm. A judgment about chemical
+structure would have to yield consequences that can be checked. A judgment about
+a loving look, too, can sometimes be confirmed. What might change the judgment?
+Consider the questions and replies of a psychological experiment. Learning that
+the exchange was a scene in a play changes what those very replies can establish
+about the person giving them. [PPF §§32–33, 358–360]
 
 ## Aspects and the forms of comparison
 

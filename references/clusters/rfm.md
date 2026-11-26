@@ -96,12 +96,13 @@ clerk who would be punished for inferring differently prove that a threat makes 
 inference valid. The example locates consequences and standards in a life in which
 inference already has its role. [RFM I §§116–118]
 
-There is also a distinction between an unambiguous rule and one leaving alternatives
-open. Bringing application into view does not erase that distinction. The words
-“we apply this rule” should therefore not replace every mathematical necessity with
-a revocable personal preference. The investigation concerns the kind of necessity
-expressed and where its apparent force has been placed. It does not declare all
-uses of “must” equivalent.
+People devise a game for their own amusement and then hold themselves to its
+rules. They could choose another game. Within this one, an instruction that
+leaves two moves open differs from one that admits only one. Consider the
+insistence that two people who multiply the same numbers correctly must get
+the same product. Its force shows in how we treat a discrepancy between their
+answers. We go over the calculations for a mistake. Our freedom to take up a
+technique can coexist with exactness in following it. [RFM I §§116–117; VII §§66–67]
 
 ## The machine as a symbol and the machine as a physical object
 
@@ -264,6 +265,6 @@ the heading “PART III 1939–40” is incorrectly numbered `63`; the next rema
 and the contents identify the opening as III §§1–2. The discussion of perspicuous
 proof at printed p. 143 is cited here as **III §1**, not III §63. This is an
 extraction correction, not a claim of a new critical edition. Supporting references
-retained from the earlier module include IV §9, VI §49 and VII §§51, 67; they were
+retained from the earlier module include IV §9, VI §49 and VII §51; they were
 not independently reread in this bounded pass and are not required to support the
 newly expanded passages above.
