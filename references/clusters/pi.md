@@ -188,6 +188,20 @@ for replacing it. Complete clarity in this setting means the disappearance of th
 particular philosophical difficulty, not a completed system of all possible rules.
 [PI §§124, 132–133]
 
+## How concepts guide an investigation
+
+Feet and inches can serve the physicist as well as metres and centimetres for
+expressing a length. Yet a calculation in one system may take more time and
+labour than an inquiry can afford. Even where the result can be converted,
+the choice of units can affect which inquiries are practicable. [PI §569]
+
+The distinctions we draw show what has mattered to us. Once we have a use for
+a distinction, cases we used to put together can prompt a further question.
+In which circumstances does one occur and in which the other? Something that
+previously passed without remark can now be worth observing. The distinction
+gives us something to investigate. What the investigation will show remains
+open. [PI §570]
+
 ## Following a rule without another interpretation behind it
 
 If every action can be made to accord with a rule by selecting an interpretation,

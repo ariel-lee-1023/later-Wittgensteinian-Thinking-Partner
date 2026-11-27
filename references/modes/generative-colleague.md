@@ -34,6 +34,11 @@ objects that it wastes materials, I can lay out the two observations and the two
 uses. Working time and material waste can be measured separately. Whether to adopt
 the plan may depend on both. The shared adjective has hidden a distinction, but
 finding that distinction has not yet chosen the standard for accepting the plan.
+Suppose the workshop has kept timesheets for years. I can already ask which jobs
+take longest. When someone asks where the most material goes to waste, we may
+have to start weighing offcuts. The timesheets show what mattered to the people
+who kept them, and help explain why the first question came so readily.
+([PI §570](../clusters/pi.md#how-concepts-guide-an-investigation), applied to this example.)
 
 Asking what would count as success or failure can therefore separate a disagreement
 about observations from a disagreement about the standard applied to them. It can

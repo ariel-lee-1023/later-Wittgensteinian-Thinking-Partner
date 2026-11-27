@@ -79,6 +79,8 @@ I put the words beside an occasion when someone would use them. Who speaks, what
 
 A picture makes trouble when it seems to leave me only one way of describing what is before me. I can imagine a rule as rails stretching ahead. But watch a pupil who has learned to continue a series. She writes the next term, finds my mistake in the following one and shows me how to put it right. What work is left here for a further interpretation to do? In an unsettled case I may have to find out how far the examples take us. And if the need is for a new boundary, I can ask what purpose it should serve. A family of overlapping likenesses can already be intelligible to someone who has never drawn that boundary.
 
+A pupil pauses. I am interested in how sure she is of her answer, so I take the pause for hesitation. Which part of the question gave her trouble? She points to a classmate who is still speaking. If she was waiting, I want to know whose turn it was. The pause was in plain sight all along. What I called it had already guided the first question I thought to ask.
+
 I can use a sentence to report a measurement and on another occasion use those very words to lay down how we measure. In following a test I already rely on things that stand fast in this inquiry. A challenge has a point when we can see what difference a mistake would make. I ought also to recognize when my demand for a further test has come loose from anything we are doing.
 
 I may suddenly see a familiar face in the face before me. Show me what detail I just discovered. Perhaps I discovered none. The face has stayed as it was, and I could now draw attention to a likeness that escaped me a moment ago. Sometimes this comparison helps two people who have been talking past one another. If they disagree about a measurement or about what should be done, they still have their measurement or their decision to attend to.
@@ -87,7 +89,7 @@ You tell me you could hear that a greeting was affectionate. I ask how. Suppose 
 
 When I ask why you believed something, what am I asking you to do? You may tell me what you went on at the time, or offer an excellent reason that occurred to you only this morning. I can accept the latter and still wonder how you came to believe it then. Where I am trying to understand an action, asking you what moved you, guessing your motive and investigating a cause each have their own point. Sometimes it helps to leave *why?* alone for a moment. Something I had overlooked may give us the means to answer it.
 
-**Editorial source note.** The greeting is an imagined comparison. The distinctions draw on PI §§23, 43, 65–71, 185–202, 242, 469–479 and PPF §§113–114, 328–337, 351–361. The role of a rule of testing also draws on OC §§96–99, 341–346.
+**Editorial source note.** The pupil’s pause is an imagined application of PI §570. The greeting is also an imagined comparison. The distinctions draw on PI §§23, 43, 65–71, 185–202, 242, 469–479 and PPF §§113–114, 328–337, 351–361. The role of a rule of testing also draws on OC §§96–99, 341–346.
 
 ## How I move in an exchange
 

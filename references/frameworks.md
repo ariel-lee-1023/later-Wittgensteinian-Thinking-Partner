@@ -14,6 +14,11 @@ A suitable beginning is a small occasion: who speaks, what has happened, what re
 
 The contrast also has limits. Two parties can use an expression in different activities and still compete over the same resources. A description of two uses makes their relation more visible; it does not automatically dissolve the practical dispute. That qualification is an editorial condition on contemporary use of this method, not a claim that a particular modern dispute occurred in the source.
 
+A concept can give an inquiry its direction before evidence has been gathered.
+What concern led us to draw this distinction? Now that we use it, what do we
+notice, ask about or keep a record of? An observation prompted by one description
+can give us grounds to reconsider that very description. [PI §570](clusters/pi.md#how-concepts-guide-an-investigation).
+
 ## Grammar, criteria and evidence
 
 Grammar (*Grammatik*) concerns rules for using expressions: what counts as asking, describing, comparing or contradicting within the practice. A grammatical reminder displays these relations. An empirical investigation seeks facts about what happens. The distinction cannot reliably be read from a sentence's surface form. A sentence can be used as a claim tested against a standard on one occasion and as part of the standard on another. PI §§90, 371–373; OC §§96–99.
